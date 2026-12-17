@@ -19,10 +19,13 @@ The registry is deliberately incomplete. Country codes denote relevance, not nat
 | Barbados (BB) | General archival records, Muslim-specific items still needed. |
 | Colombia (CO), Ecuador (EC), Venezuela (VE) | Negros y Esclavos series and Cartagena collections; country-specific original evidence needed. |
 | Mexico (MX) | Spanish accounts, Estevanico's personal practice not established. |
+| Benin (BJ) | Agudá and Muslim communities; Porto-Novo, Ouidah, Agoué, mosque records and colonial sources. |
+| Ghana (GH) | Tabom reverse diaspora; Brazil House, community testimony and original deeds outstanding. |
+| Togo (TG) | Aného regional returnee leads; direct Muslim-returnee primary item not located. |
 | Senegal (SN), Mauritania (MR) | Haalpulaar and Taal manuscript collections, Fuuta Tooro comparative history; independently verify origin of individuals. |
 | Guinea (GN) | Fuuta Jalon Pular Ajami, Labé/Timbo/Dalaba corpus; comparative educational context. |
 | Mali (ML) | Timbuktu/Djenné library collections, Massina; distinguish later manuscript witnesses from older texts. |
 | Gambia (GM) | Ayuba Diallo historical sources and public heritage context; specific routes need evidence. |
 | Sierra Leone (SL), UK (GB) | Liberated African registers and historical institutional collections; no religion inference from names. |
 
-Remaining research queues: Puerto Rico, Antigua, Grenada, Saint Lucia, Saint Vincent, Belize, Canada, Argentina, Uruguay, Chile, Peru, Guinea-Bissau, Nigeria, Niger, Burkina Faso and Ghana. No claim of a newly located Muslim artifact in those places yet. Search in local languages and document negative results.
+Remaining research queues: Puerto Rico, Antigua, Grenada, Saint Lucia, Saint Vincent, Belize, Canada, Argentina, Uruguay, Chile, Peru, Guinea-Bissau, Nigeria, Niger, Burkina Faso and Cameroon. No claim of a newly located Muslim artifact in those places yet. Search in local languages and document negative results.

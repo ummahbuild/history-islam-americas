@@ -197,6 +197,34 @@
       "scope": "Indian immigration registers and certificates",
       "use": "Request original record and registration number; do not infer religion.",
       "type": "archive"
+    },
+    {
+      "name": "Islam West Africa Collection",
+      "url": "https://islam.zmo.de/s/afrique_ouest/item-set/2192",
+      "scope": "Benin, Togo, Nigeria and other West African Islamic press and documents",
+      "use": "Use source item identifiers, original scans versus machine summaries, rights.",
+      "type": "archive"
+    },
+    {
+      "name": "Yale MAVCOR",
+      "url": "https://mavcor.yale.edu/mavcor-journal/transcontinental-genealogy-afro-brazilian-mosque",
+      "scope": "Afro-Brazilian mosque material culture and research",
+      "use": "Follow photographed object to original institution; check figure rights.",
+      "type": "research"
+    },
+    {
+      "name": "Herskovits Library Arabic manuscripts",
+      "url": "https://libguides.northwestern.edu/arabic-manuscripts",
+      "scope": "West African Arabic/Ajami catalogues, including Ghana and Nigeria",
+      "use": "Retrieve original item ID and distinguish scans from holdings.",
+      "type": "archive"
+    },
+    {
+      "name": "Accra Architecture Archive",
+      "url": "https://accraarchive.squarespace.com/blog/zdqv9t9qp7ylqb20ccqzybpe3eg1xs",
+      "scope": "Historical built environment and Tabom heritage",
+      "use": "Community and archival provenance review before historical assertions.",
+      "type": "public_history"
     }
   ],
   "experts": [
@@ -332,6 +360,34 @@
       "profile_url": "https://lsa.umich.edu/studying-religion/people/faculty/aliyah-khan.html",
       "relevant_work": "Far from Mecca: Globalizing the Muslim Caribbean",
       "potential_review_area": "Afro- and Indo-Muslim Caribbean history, literary evidence, gender and cultural memory"
+    },
+    {
+      "name": "Ayodeji Ogunnaike",
+      "research_context": "McGill faculty profile; African and Afro-diasporic religions",
+      "profile_url": "https://www.mcgill.ca/religiousstudies/ayodeji-ogunnaike",
+      "relevant_work": "Transcontinental Genealogy of the Afro-Brazilian Mosque",
+      "potential_review_area": "Mosque architecture and material provenance"
+    },
+    {
+      "name": "Lisa Earl Castillo",
+      "research_context": "Independent scholar, Bahia; NHC former fellow",
+      "profile_url": "https://nationalhumanitiescenter.org/former-fellows-of-the-center/lisa-earl-castillo-nhc-fellow-2018-19/",
+      "relevant_work": "Saliu Salvador Ramos das Neves (with Kristin Mann)",
+      "potential_review_area": "Bahia archives, returnees and historical family records"
+    },
+    {
+      "name": "Kristin Mann",
+      "research_context": "Emory affiliation in 2024 publication; historical profile",
+      "profile_url": "https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055",
+      "relevant_work": "Saliu Salvador Ramos das Neves; Lagos history",
+      "potential_review_area": "Lagos land records and returnee biographies"
+    },
+    {
+      "name": "Kwame Essien",
+      "research_context": "Lehigh; Africa and reverse diasporic migration",
+      "profile_url": "https://m.history.cas.lehigh.edu/faculty-staff/kwame-essien",
+      "relevant_work": "Brazilian-African Diaspora in Ghana: The Tabom",
+      "potential_review_area": "Tabom oral testimony, land and settlement sources"
     }
   ]
 }

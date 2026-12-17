@@ -46,3 +46,12 @@ Machine-readable list: [research_directory.json](../data/research_directory.json
 |---|---|---|---|
 | [Karoline P. Cook](https://pure.royalholloway.ac.uk/en/persons/karoline-cook/) | Royal Holloway; Iberian Atlantic history and Morisco diaspora | Forbidden Passages | Spanish colonial court records, migration restrictions, coerced conversion and Morisco classifications |
 | [Aliyah Khan](https://lsa.umich.edu/studying-religion/people/faculty/aliyah-khan.html) | University of Michigan; Caribbean literature and Muslim diasporas | Far from Mecca: Globalizing the Muslim Caribbean | Afro- and Indo-Muslim Caribbean history, literary evidence, gender and cultural memory |
+
+## Reverse Atlantic specialist leads
+
+| Scholar | Profile | Work | Potential review |
+|---|---|---|---|
+| [Ayodeji Ogunnaike](https://www.mcgill.ca/religiousstudies/ayodeji-ogunnaike) | McGill faculty profile; African and Afro-diasporic religions | Transcontinental Genealogy of the Afro-Brazilian Mosque | Mosque architecture and material provenance |
+| [Lisa Earl Castillo](https://nationalhumanitiescenter.org/former-fellows-of-the-center/lisa-earl-castillo-nhc-fellow-2018-19/) | Independent scholar, Bahia; NHC former fellow | Saliu Salvador Ramos das Neves (with Kristin Mann) | Bahia archives, returnees and historical family records |
+| [Kristin Mann](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) | Emory affiliation in 2024 publication; historical profile | Saliu Salvador Ramos das Neves; Lagos history | Lagos land records and returnee biographies |
+| [Kwame Essien](https://m.history.cas.lehigh.edu/faculty-staff/kwame-essien) | Lehigh; Africa and reverse diasporic migration | Brazilian-African Diaspora in Ghana: The Tabom | Tabom oral testimony, land and settlement sources |

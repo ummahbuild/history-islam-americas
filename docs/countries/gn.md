@@ -22,10 +22,10 @@ Boston University; EAP; manuscript owners and local scholars (not confirmed part
 
 | Access class | Count |
 |---|---:|
-| catalogue | 3 |
+| catalogue | 4 |
 | contextual_site | 1 |
 | digitized_collection | 1 |
-| digitized_item | 22 |
+| digitized_item | 23 |
 | scholarly_lead | 1 |
 
 ### Source links
@@ -63,6 +63,11 @@ An item marked digitized is indexed from the institution description, not necess
 - **us-nd-ibrahima-writing** — [Abd al-Rahman Ibrahima Arabic writing, 1828](https://marble.nd.edu/item/34dff031-3999-4968-9bc2-91d9f2386043) (digitized_item; Hesburgh Libraries Notre Dame; reference: MSN/EA 0200-08). Original catalogued as 1828 Arabic writing, downloadable image and IIIF manifest advertised; compare with printed facsimile, verify attribution.
 - **us-nhc-ibrahima-galaxy** — [Cyrus Griffin's Southern Galaxy interviews with Abd al-Rahman, 1828](https://nationalhumanitiescenter.org/pds/maai/freedom/text1/ibrahima.pdf) (contextual_site; National Humanities Center; reference: pending). Educational edition of historical newspaper excerpts, compare to original issues and editing.
 
+
+### Fula and reverse-diaspora research expansion
+
+- **gn-bnf-marty-1921** — [L’Islam en Guinée: Fouta-Diallon, 1921](https://gallica.bnf.fr/ark:/12148/bpt6k91426v) (digitized_item; Bibliothèque nationale de France; bpt6k91426v). French colonial-era study of Fuuta Jalon, not unmediated Muslim testimony. Use only critically; BnF Gallica handle reported by Africa Commons.
+- **gn-sn-bu-african-ajami** — [African Ajami Library access guide](https://www.bu.edu/africa/research/projects/african-ajami/) (catalogue; Boston University; identifier pending). Guide to OpenBU and digitization projects; original 2015/2016 records may be alternate representations of NEH selections. Verify handle identity; do not duplicate scans.
 
 ## Contributor deliverable
 

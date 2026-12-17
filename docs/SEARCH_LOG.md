@@ -53,3 +53,9 @@ Never interpret a negative search as proof that no historical record exists. Rec
 - Trinidad, Guyana and Suriname: located government registers/inventories and indexes; distinguish original scans from finding aids and later migration.
 - LOC: six additional witness records, including Arabic description of China written in Liberia; no full transcription undertaken. Smithsonian: two later-era objects.
 - Published scholarly profiles for Karoline Cook and Aliyah Khan; no contact.
+
+## Fula and Brazilian returnee expansion
+- EAP1245 exact archive identifiers, Taal/Ba/Sy manuscripts: catalogue records, images referenced, no folio examination. EAP387 and EAP535: named Nigerian collections and items; catalogue ambiguities recorded.
+- Portuguese passport searches identified APEB digitization and UNESCO nomination, plus FamilySearch guide and two theses. Full images/access and competing end dates unresolved.
+- Bahia–Lagos: Saliu study and exact footnote shelfmarks; original 1851 map digital record; 1891 Lagos survey reproduced in research.
+- Mosque material evidence: Yale object page with BM photograph, 1894 reproduction, IWAC historic Benin press and modern image collection. Ghana community interview/architecture; Togo direct Muslim-specific primary artifact not located.

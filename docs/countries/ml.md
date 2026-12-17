@@ -22,9 +22,10 @@ HMML; SAVAMA-DCI; EAP; family custodians (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| catalogue | 2 |
+| catalogue | 3 |
 | contextual_site | 2 |
-| digitized_collection | 7 |
+| digitized_collection | 8 |
+| digitized_item | 2 |
 | scholarly_lead | 2 |
 
 ### Source links
@@ -43,6 +44,13 @@ An item marked digitized is indexed from the institution description, not necess
 - **ml-hmml-nioumanta** — [Aîchata Nioumanta Family Library, Djenné](https://hmml.org/collections/repositories/mali/a%C3%AEchata-nioumanta-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative scholarly context; identify work date separately from witness. Rights: Link only; check item-level rights and access before reuse.
 - **ml-hmml-toure** — [Hasseye Toure Family Library, Djenné](https://hmml.org/collections/repositories/mali/hasseye-toure-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative corpus; verify item metadata and permissions. Rights: Link only; check item-level rights and access before reuse.
 - **ml-hmml-sidibe** — [Thioucoury Sidibe Family Library, Djenné](https://hmml.org/collections/repositories/mali/thioucoury-sidibe-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative corpus; verify item metadata and permissions. Rights: Link only; check item-level rights and access before reuse.
+
+### Fula and reverse-diaspora research expansion
+
+- **ml-eap1245-madani** — [Madani Taal Mali manuscripts](https://searcharchives.bl.uk/catalog/032-004253851) (digitized_collection; British Library EAP / Taal family collections; EAP1245/3). Three manuscripts formerly in Koniakari, relocated to Dakar after digitization; 1,148 TIFF images.
+- **sn-eap1245-jawahir** — [Jawahir al-Maʿani, Haalpulaar manuscript witness](https://searcharchives.bl.uk/catalog/040-004253849) (digitized_item; British Library EAP / Taal family collections; EAP1245/2/7). 516 TIFFs; custodian reports Fulani scholarly copy and local Haalpulaar style. Catalogue 1799? may refer to underlying text; verify physical witness date.
+- **ml-eap1245-muwatta** — [Al-Muwatta, manuscript attributed to Umar Taal tradition](https://searcharchives.bl.uk/catalog/040-004253854) (digitized_item; British Library EAP / Taal family collections; EAP1245/3/3). 345 TIFFs per parent finding aid. Catalogue attributes copy to Umar Taal yet dates record 1901; resolve colophon and dating discrepancy rather than assert autograph. Compare Maliki education and law; not proof of Bilali lineage.
+- **gh-ng-sn-ml-nwu-arabic** — [Herskovits Arabic manuscripts from West Africa](https://libguides.northwestern.edu/arabic-manuscripts) (catalogue; Northwestern University Herskovits Library; identifier pending). Over 5,000 Arabic-script materials including Fulfulde, Hausa and Wolof; University of Ghana subgroup and partial digitization. Resolve actual item IDs before claiming digital access.
 
 ## Contributor deliverable
 

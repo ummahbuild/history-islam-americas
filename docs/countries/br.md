@@ -22,11 +22,11 @@ APEB; Biblioteca Nacional; UNIFESP; Slave Societies Digital Archive (not confirm
 
 | Access class | Count |
 |---|---:|
-| catalogue | 4 |
+| catalogue | 8 |
 | contextual_site | 1 |
 | digitized_collection | 4 |
-| digitized_item | 1 |
-| scholarly_lead | 10 |
+| digitized_item | 2 |
+| scholarly_lead | 16 |
 
 ### Source links
 
@@ -59,6 +59,20 @@ An item marked digitized is indexed from the institution description, not necess
 
 - **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
 
+
+### Fula and reverse-diaspora research expansion
+
+- **br-apeb-passports-unesco** — [Bahia passport series: enslaved, freed, free and repatriated Africans](https://media.unesco.org/sites/default/files/webform/mtd001/270_2025_brasil.pdf) (catalogue; Arquivo Público do Estado da Bahia / UNESCO regional nomination; 2025 nomination 270). Official nomination dossier describes holdings and digitization. Date range differs from 2026 state announcement (1821–1889 vs 1821–1899); confirm archival inventory. No full series access established.
+- **br-apeb-passports-digitization** — [Digitization agreement for Bahia passport and related records](https://www.ba.gov.br/cultura/noticia/2024-02/53433/acordo-de-cooperacao-tecnica-viabiliza-digitalizacao-de-documentos) (catalogue; Bahia State Culture Secretariat; identifier pending). 2017 announcement lists passports, manumission, consular records and African freedpeople correspondence; find individual image collections, not proof complete digitization.
+- **br-fs-salvador-passengers** — [Salvador passenger and immigrant records, 1855–1964](https://www.familysearch.org/pt/search/collection/1928179) (catalogue; FamilySearch / APEB; 1928179). Collection entry, original register access may depend on permissions/login; includes a wide period and not solely returnees. Verify outbound coverage.
+- **br-bn-weylle-salvador** — [Topographic map of Salvador da Bahia, ca. 1851](https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/37130) (digitized_item; Biblioteca Nacional Digital; 20.500.12156.3/37130). Original digitized map credited to Carlos Augusto Weylle; compare neighborhood locations in archival scholarship, not proof of resident faith.
+- **br-ng-saliu-castillo** — [Saliu Salvador Ramos das Neves, a Nineteenth-Century Yoruba Muslim in the Black Atlantic](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; History in Africa / Cambridge Core; S0361541324000019). Biographical study and detailed archival notes; Yoruba Muslim returnee, not evidence of Fula ethnicity. Use documented primary witnesses, not inferred lineage.
+- **br-ng-bj-sn-yale-mosques** — [Transcontinental genealogy of the Afro-Brazilian mosque](https://mavcor.yale.edu/mavcor-journal/transcontinental-genealogy-afro-brazilian-mosque) (scholarly_lead; Yale MAVCOR; identifier pending). Ayodeji Ogunnaike study with historic and contemporary photographs; Senegal architectural transmission remains unresolved.
+- **gh-essien-tabom** — [Brazilian-African diaspora in Ghana: the Tabom](https://www.si.edu/object/siris_sil_1084095) (scholarly_lead; Smithsonian Libraries bibliographic record; siris_sil_1084095). Kwame Essien study of memory, land and settlement; use for source discovery, not blanket religious classification.
+- **tg-bj-reverse-diaspora** — [Reverse Diaspora across the Black Atlantic](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E4DC23E7EA8878490CEFDF51B82A891D/S2052261425100056a.pdf/reverse-diaspora-across-the-black-atlantic-the-brazilian-returnees-in-francophone-african-fiction.pdf) (scholarly_lead; Cambridge Journal of Postcolonial Literary Inquiry; 10.1017/pli.2025.10005). Regional returnee context with Togo and Benin; fiction analysis and archival references, not individual Muslim primary evidence.
+- **br-ng-us-turner-papers** — [Lorenzo Dow Turner Papers](https://sova.si.edu/record/ACMA.06-017) (catalogue; Smithsonian Anacostia Community Museum Archives; ACMA.06-017). Original photographs, sound recordings, notes and correspondence; Bahia and Nigeria series. Locate item access and permission, not assumed direct Fula links.
+- **br-ufba-moreira-passports** — [Vivendo sem amarras: Bahia–Africa voyages, 1840–1860](https://repositorio.ufba.br/bitstream/ri/33176/1/MOREIRA%2C%20Emanuelle%20Maia.%202018.%20Vivendo%20sem%20amarras_%20as%20viagens%20de%20africanos%20libertos%20entre%20a%20Bahia%20e%20a%20Costa%20da%20%C3%81frica%20%281840-1860%29.pdf) (scholarly_lead; Universidade Federal da Bahia; identifier pending). Thesis with passport folios, including named women travelers and record distinctions; return to originals before claims.
+- **br-uff-souza-retornos** — [Entre margens: return of freed Africans from Brazil, 1830–1870](https://www.historia.uff.br/stricto/teses/Tese-2008_SOUZA_Monica_Lima_e-S.pdf) (scholarly_lead; Universidade Federal Fluminense; identifier pending). Thesis includes archive citations for passport records and destinations; use for retrieval rather than count extrapolation.
 
 ## Contributor deliverable
 

@@ -47,3 +47,12 @@ Machine-readable list: [research_directory.json](../data/research_directory.json
 | [Sierra Leone Public Archives](https://sierraleonepublicarchives.gov.sl/Public/about.php) | Local custodians and EAP digitization projects | Consult research-only BL copies and local archive access; confirm permissions. |
 | [National Archives of Trinidad and Tobago](https://www.natt.gov.tt/node/154) | Indenture, emancipation and national archives | Start with fonds and volume inventories; confirm access to original records. |
 | [National Archives of Guyana](https://nationalarchives.gov.gy/indian-immigration/) | Indian immigration registers and certificates | Request original record and registration number; do not infer religion. |
+
+## Afro-Brazilian and West African archives
+
+| Site | Scope | Responsible use |
+|---|---|---|
+| [Islam West Africa Collection](https://islam.zmo.de/s/afrique_ouest/item-set/2192) | Benin, Togo, Nigeria and other West African Islamic press and documents | Use source item identifiers, original scans versus machine summaries, rights. |
+| [Yale MAVCOR](https://mavcor.yale.edu/mavcor-journal/transcontinental-genealogy-afro-brazilian-mosque) | Afro-Brazilian mosque material culture and research | Follow photographed object to original institution; check figure rights. |
+| [Herskovits Library Arabic manuscripts](https://libguides.northwestern.edu/arabic-manuscripts) | West African Arabic/Ajami catalogues, including Ghana and Nigeria | Retrieve original item ID and distinguish scans from holdings. |
+| [Accra Architecture Archive](https://accraarchive.squarespace.com/blog/zdqv9t9qp7ylqb20ccqzybpe3eg1xs) | Historical built environment and Tabom heritage | Community and archival provenance review before historical assertions. |

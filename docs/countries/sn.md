@@ -22,10 +22,11 @@ BU NEH Ajami; EAP; local custodians (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| catalogue | 7 |
+| catalogue | 9 |
 | contextual_site | 1 |
-| digitized_collection | 4 |
-| digitized_item | 9 |
+| digitized_collection | 8 |
+| digitized_item | 14 |
+| scholarly_lead | 1 |
 
 ### Source links
 
@@ -55,6 +56,21 @@ An item marked digitized is indexed from the institution description, not necess
 - **us-yale-omar-letter** — [Omar ibn Said letter and diagram, ca. 1819](https://vrme.yale.edu/posts/2026-06-10-omar-ibn-said-letter-manuscript) (digitized_item; Yale Beinecke Library; reference: JWJ MSS 185). Yale exhibit reproduces image and call number, distinguishes visual observation from exhibit interpretation.
 - **us-yale-omar-portrait** — [Photographic portrait of Omar ibn Said (Uncle Moreau)](https://brbl-dl.library.yale.edu/vufind/Record/3519611) (catalogue; Yale Beinecke Library; reference: 3519611 (legacy record)). Legacy item URL cited by LOC related resources; link/current image access not independently confirmed.
 
+
+### Fula and reverse-diaspora research expansion
+
+- **sn-eap1245-ba** — [Mountaga Ba family manuscripts](https://searcharchives.bl.uk/catalog/032-004253786) (digitized_collection; British Library EAP / Taal family collections; EAP1245/1). Pate Galo family archive, 56 books/paper stacks and 2,042 TIFFs according to catalogue. Arabic and Pulaar.
+- **sn-eap1245-madani** — [Madani Taal Senegal manuscripts](https://searcharchives.bl.uk/catalog/032-004253842) (digitized_collection; British Library EAP / Taal family collections; EAP1245/2). Dakar collection, 8 manuscripts; distinguish original texts, copies and custodial dates.
+- **ml-eap1245-madani** — [Madani Taal Mali manuscripts](https://searcharchives.bl.uk/catalog/032-004253851) (digitized_collection; British Library EAP / Taal family collections; EAP1245/3). Three manuscripts formerly in Koniakari, relocated to Dakar after digitization; 1,148 TIFF images.
+- **sn-eap1245-tijani-letters** — [Lessons from Ahmad al-Tijani: letters copied by Umar Taal](https://searcharchives.bl.uk/catalog/040-004253845) (digitized_item; British Library EAP / Taal family collections; EAP1245/2/3). 369 TIFFs; Arabic handwritten copies of correspondence; scribe and intellectual chronology as catalogued; not original letters of al-Tijani.
+- **sn-eap1245-jawahir** — [Jawahir al-Maʿani, Haalpulaar manuscript witness](https://searcharchives.bl.uk/catalog/040-004253849) (digitized_item; British Library EAP / Taal family collections; EAP1245/2/7). 516 TIFFs; custodian reports Fulani scholarly copy and local Haalpulaar style. Catalogue 1799? may refer to underlying text; verify physical witness date.
+- **ml-eap1245-muwatta** — [Al-Muwatta, manuscript attributed to Umar Taal tradition](https://searcharchives.bl.uk/catalog/040-004253854) (digitized_item; British Library EAP / Taal family collections; EAP1245/3/3). 345 TIFFs per parent finding aid. Catalogue attributes copy to Umar Taal yet dates record 1901; resolve colophon and dating discrepancy rather than assert autograph. Compare Maliki education and law; not proof of Bilali lineage.
+- **sn-eap1245-sy** — [Oumar Sy Pulaar manuscript collection](https://searcharchives.bl.uk/catalog/032-004253855) (digitized_collection; British Library EAP / Taal family collections; EAP1245/4). Ten documents and poems; modern living literary tradition and community history, not slave-era primary testimony.
+- **sn-eap1245-sy-praise** — [Oumar Sy praise poetry in two scripts](https://searcharchives.bl.uk/catalog/040-004253860) (digitized_item; British Library EAP / Taal family collections; EAP1245/4/5). 50 TIFFs, 1990s; text description says Ajami and Latin, script metadata inconsistent. Useful comparative example, not colonial testimony.
+- **sn-mr-ng-eap1245-ba-say** — [Muhammad al-Ghali Ba: Say with me](https://searcharchives.bl.uk/catalog/040-004253800) (digitized_item; British Library EAP / Taal family collections; EAP1245/1/14). 19 TIFFs; 1968 Arabic poems and speeches in Nouakchott, including elegy for companion who died in Nigeria. Later interregional scholarship; no evidence of a Brazil connection.
+- **gh-ng-sn-ml-nwu-arabic** — [Herskovits Arabic manuscripts from West Africa](https://libguides.northwestern.edu/arabic-manuscripts) (catalogue; Northwestern University Herskovits Library; identifier pending). Over 5,000 Arabic-script materials including Fulfulde, Hausa and Wolof; University of Ghana subgroup and partial digitization. Resolve actual item IDs before claiming digital access.
+- **gn-sn-bu-african-ajami** — [African Ajami Library access guide](https://www.bu.edu/africa/research/projects/african-ajami/) (catalogue; Boston University; identifier pending). Guide to OpenBU and digitization projects; original 2015/2016 records may be alternate representations of NEH selections. Verify handle identity; do not duplicate scans.
+- **br-ng-bj-sn-yale-mosques** — [Transcontinental genealogy of the Afro-Brazilian mosque](https://mavcor.yale.edu/mavcor-journal/transcontinental-genealogy-afro-brazilian-mosque) (scholarly_lead; Yale MAVCOR; identifier pending). Ayodeji Ogunnaike study with historic and contemporary photographs; Senegal architectural transmission remains unresolved.
 
 ## Contributor deliverable
 

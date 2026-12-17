@@ -22,7 +22,7 @@ Library of Congress; Digital Library of Georgia; National Archives; Smithsonian;
 
 | Access class | Count |
 |---|---:|
-| catalogue | 15 |
+| catalogue | 16 |
 | contextual_site | 7 |
 | digitized_collection | 7 |
 | digitized_item | 31 |
@@ -103,6 +103,10 @@ An item marked digitized is indexed from the institution description, not necess
 - **us-si-el-hadi-beads** — [Wooden prayer beads owned by Suliaman El-Hadi](https://collections.si.edu/search/record/ark%3A/65665/fd503fdb9061ee14be3b5b550b696273b84?q=%22Identity%22) (digitized_item; Smithsonian NMAAHC; 2014.40.4). Late 20th-century material culture and poet/musician religious life; not colonial artifact. Catalogue reports no known copyright restrictions, verify before reuse.
 - **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
 
+
+### Fula and reverse-diaspora research expansion
+
+- **br-ng-us-turner-papers** — [Lorenzo Dow Turner Papers](https://sova.si.edu/record/ACMA.06-017) (catalogue; Smithsonian Anacostia Community Museum Archives; ACMA.06-017). Original photographs, sound recordings, notes and correspondence; Bahia and Nigeria series. Locate item access and permission, not assumed direct Fula links.
 
 ## Contributor deliverable
 

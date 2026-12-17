@@ -42,3 +42,7 @@ See [archive playbook](ARCHIVE_PLAYBOOK.md) for further classes of primary mater
 - [Liberated African registers](https://searcharchives.bl.uk/catalog/036-002766996), EAP443/1/17: research-only digital series with individual volume records.
 - [Dukur Arabic witness describing China](https://www.loc.gov/item/2018371880/), [Bird translation of Origin of Man](https://www.loc.gov/item/2018662611/), [1865 printed extracts](https://www.loc.gov/item/2018662629/), [Dwight preface](https://www.loc.gov/item/2018662627/): separate textual artifacts and representations associated with Liberia and US archival networks, not additional Omar autograph manuscripts.
 - [Muhammad Ali letter, ca. 1968](https://nmaahc.si.edu/object/nmaahc_2018.75ab): personal religious account in a later era; review original and rights before quoting.
+
+## Fula and return migration
+
+See [item-level Fula manuscript table](FULA_RESEARCH.md) and [Brazil–West Africa documentary retrieval plan](BRAZIL_WEST_AFRICA_RETURN.md), including EAP1245 Taal copies, EAP387 Fulfulde poetry, original Salvador map, mosque photographs and colonial publications. Direct individual returnee passports and wills remain retrieval tasks.

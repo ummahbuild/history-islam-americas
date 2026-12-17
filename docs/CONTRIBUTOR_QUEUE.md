@@ -64,3 +64,13 @@ Updated 2026-12-18. These are live issues, not completed research. Pick one boun
 - [#43 Locate the 1543 provision and New Spain witnesses](https://github.com/ummahbuild/history-islam-americas/issues/43)
 - [#44 Sierra Leone liberated African register inventory](https://github.com/ummahbuild/history-islam-americas/issues/44)
 - [#41 Caribbean post-emancipation Muslim community evidence](https://github.com/ummahbuild/history-islam-americas/issues/41)
+
+## Fula manuscripts and Afro-Brazilian Atlantic return
+
+- [#45 Fuuta Jalon scholar and place-name index](https://github.com/ummahbuild/history-islam-americas/issues/45)
+- [#46 Ghana Tabom and Togo Aného primary records](https://github.com/ummahbuild/history-islam-americas/issues/46)
+- [#47 Taal family individual manuscript witnesses](https://github.com/ummahbuild/history-islam-americas/issues/47)
+- [#48 Nana Asma’u and Sokoto–Adamawa Fulfulde witnesses](https://github.com/ummahbuild/history-islam-americas/issues/48)
+- [#49 Bahia passport and returnee record inventory](https://github.com/ummahbuild/history-islam-americas/issues/49)
+- [#50 Afro-Brazilian mosque heritage Benin and Nigeria](https://github.com/ummahbuild/history-islam-americas/issues/50)
+- [#51 Saliu Salvador Ramos das Neves primary records](https://github.com/ummahbuild/history-islam-americas/issues/51)

@@ -42,6 +42,11 @@ The project focuses on thirteen connected research tracks. Each track has specif
 
 The [primary-source gateway](docs/PRIMARY_SOURCES.md) provides identifiers, custodians and retrieval tasks; the [archive playbook](docs/ARCHIVE_PLAYBOOK.md) explains where to look for original objects by source type and how to make a responsible request.
 
+## Fula and reverse Atlantic diaspora
+
+- [Fula and Fulfulde manuscript research](docs/FULA_RESEARCH.md) — Fuuta Jalon, Fuuta Tooro, Senegal, Mali, Mauritania, Sokoto and Adamawa; item-level digitized sources and comparison rules.
+- [Brazil–West Africa return migration](docs/BRAZIL_WEST_AFRICA_RETURN.md) — Muslim returnees, Yoruba and other communities, archival passports, mosque architecture and confirmed versus unresolved links across Benin, Nigeria, Ghana, Togo and Senegal.
+
 ## Newly expanded research: Iberian Atlantic and post-emancipation
 
 - [Spanish colonial archives and the Morisco diaspora](docs/IBERIAN_ATLANTIC.md) — 1577 Hispaniola licence, Mexico 1568 royal instructions and Peru 1589 correspondence; distinct from African Muslim histories.
