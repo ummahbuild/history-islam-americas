@@ -10,6 +10,7 @@ Our starting cases include Omar ibn Said (North Carolina), Bilali Muhammad (Geor
 
 ## Start here
 
+- [Live contributor queue](docs/CONTRIBUTOR_QUEUE.md) — country and engineering tasks with GitHub issues.
 - [Contributing](CONTRIBUTING.md) — researchers, historians, archivists, translators, engineers and community contributors.
 - [AGENTS.md](AGENTS.md) — operational instructions for AI-assisted research.
 - [Agent reference index](llms.txt) — compact navigation and stable citation conventions.

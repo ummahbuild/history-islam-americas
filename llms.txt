@@ -5,6 +5,7 @@
 - [AGENTS.md](AGENTS.md): agent workflow and response contract.
 - [Evidence & rights](docs/EVIDENCE_AND_RIGHTS.md): permissions, consent, uncertainty.
 - [Data model](docs/DATA_MODEL.md): stable IDs, status semantics.
+- [Live contributor queue](docs/CONTRIBUTOR_QUEUE.md)
 ## Data
 - [Source registry](data/sources.jsonl): JSONL, primary catalogue links and separate leads.
 - [Connections](data/connections.jsonl): qualified regional links, not voyage routes.
