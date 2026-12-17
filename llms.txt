@@ -12,8 +12,10 @@
 - [Source schema](schemas/source.schema.json)
 - [Connection schema](schemas/connection.schema.json)
 ## Research
+- [Country dossier index](docs/countries/README.md): country-specific source references, terms and tasks.
 - [Countries](docs/COUNTRIES.md)
 - [Resources](docs/RESOURCES.md)
+- [Search log and template](docs/SEARCH_LOG.md)
 - [Methodology](docs/METHODOLOGY.md)
 - [Founding-era evidence](docs/FOUNDING_ERA.md)
 - [Research plan](docs/RESEARCH_PLAN.md)

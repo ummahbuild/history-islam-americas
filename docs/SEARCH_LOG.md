@@ -1,0 +1,38 @@
+# Archival search and discovery log
+
+## 2026-12-18 expansion
+
+Discovery through institution catalogue pages, project indices and public search results. These records are catalogued, not independently examined full images. Source records are pointers only, with rights noted separately. This pass did not access private repositories, download scans, or transcribe documents.
+
+| Research area | Example executed terms | Result / limitation |
+|---|---|---|
+| LOC / early US & Liberia | `site:loc.gov/item "Omar ibn Said Collection" "letter" "Liberia" Benson Roberts`; `site:loc.gov/item Ibrahima Abd al Rahman portrait writing` | Item URLs and letters obtained; full LOC index opening failed, follow up on remaining items. |
+| Jamaica | `Richard Robert Madden twelve months residence West Indies 1835 digitized HathiTrust Jamaica`; `Angus library Baptist missionary society Oxford archive catalogue` | Princeton edited narrative and Angus repository located; original Kabā/Watara shelfmarks not confirmed. |
+| Brazil | `site:ba.gov.br atom revolta dos malês arquivo público manuscritos árabes` | Official APEB notice and access path found; actual dossier item IDs and images not retrieved. |
+| Puerto Rico | `Puerto Rico registro central esclavos 1872 digitized archivo general` | PARES item and digital archive links found; image access per item not checked. |
+| Cuba | `Cuba slave trade digitized parish records endangered archives project Cuba slavery Vanderbilt` | SSDA corpus located; no particular faith attribution established. |
+| Haiti | `Haiti Saint Domingue digitized colonial archives marronage runaway advertisements database`; `site:gallica.bnf.fr Saint Domingue Affiches américaines` | Index and BnF collection located; exact Muslim notices not established. |
+| Suriname and Dutch Caribbean | `Suriname slave registers database national archives slave registers 1830 1863 digitized` | National Archives guide links scanned register folios and notes gaps; emancipation records distinguish originals and compensation schedules. |
+| Canada | `Canada enslaved Africans Black Loyalists Book of Negroes digitized Nova Scotia archives` | Register scans portal located; no specific Muslim identity shown. |
+| Peru / Colombia / Mexico | `Peru archivo digital esclavos manumision archivo general nación`; `Colombia archivo general nación negros y esclavos digital consulta`; `Mexico archivo general nación esclavos negros digital documentos esclavitud` | Official archival starting points, not Muslim-specific finds. |
+| Fuuta Jalon / Senegal | `Guinea Futa Jalon EAP1430 Arabic Ajami digitized manuscript`; BU Fula index and item links | Completed project report and all 20 index entries catalogued; shared handles are not unique physical object IDs; 49-collection item inventory outstanding. |
+| Mali / Mauritania / Nigeria | `site:hmml.org Mali Djenné manuscripts digitized library`; `Mauritania Arabic manuscript digital library collection Chinguetti`; `Nigeria Hausa Ajami manuscripts digital British Library EAP` | Collection and item leads, comparative not direct links to diaspora individuals. |
+
+## Contributor template
+
+One log per bounded question. Save as Markdown under a descriptive path in a PR, never put personal data or restricted copies in the repository.
+
+- Researcher/agent and model/version (if used):
+- Search date (ISO):
+- Country, period, question and alternative hypothesis:
+- Archive or search engine:
+- Exact search terms, filters, and language:
+- Hits: source ID + exact item URL + shelfmark:
+- Access status (index/scan/restricted/not found):
+- Original page/folio or reason not examined:
+- Rights and attribution:
+- Unsuccessful terms or inaccessible collections:
+- What evidence is still missing:
+- Next action and specialist review needed:
+
+Never interpret a negative search as proof that no historical record exists. Record catalogue outages, variants, missing register series and OCR limitations.

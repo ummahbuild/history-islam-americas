@@ -14,6 +14,7 @@ Our starting cases include Omar ibn Said (North Carolina), Bilali Muhammad (Geor
 - [AGENTS.md](AGENTS.md) — operational instructions for AI-assisted research.
 - [Agent reference index](llms.txt) — compact navigation and stable citation conventions.
 - [Source catalogue](data/sources.jsonl) — machine-readable seed records.
+- [Expanded country dossiers](docs/countries/README.md) — scoped searches, archive pointers and deliverables.
 - [Country research coverage](docs/COUNTRIES.md) — Americas and West Africa; gaps marked explicitly.
 - [Source and tool directory](docs/RESOURCES.md) — archives, digital humanities projects and technical standards.
 - [Evidence, ethics and rights](docs/EVIDENCE_AND_RIGHTS.md) — mandatory research and publishing rules.

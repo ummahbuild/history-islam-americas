@@ -1,0 +1,55 @@
+# Mali (ML)
+
+Updated 2026-12-18. This is a research dossier, not a verified narrative.
+
+## Research question
+
+Map Djenné, Timbuktu and Massina scholarly networks and manuscripts.
+
+## Search vocabulary (historical terms are archival queries, not modern labels)
+
+Massina; Macina; Maasin; Hamdallahi; Fulbe; Peul; manuscrits arabes; Djenné; Tombouctou; Taal
+
+## Approach
+
+Use HMML family collections and EAP1245; find catalogued items relevant to Massina while avoiding equating all Mali manuscripts with Fula tradition.
+
+## Archive and partner leads
+
+HMML; SAVAMA-DCI; EAP; family custodians (not confirmed partners).
+
+## Source registry
+
+| Access class | Count |
+|---|---:|
+| catalogue | 2 |
+| contextual_site | 2 |
+| digitized_collection | 7 |
+| scholarly_lead | 2 |
+
+### Source links
+
+An item marked digitized is indexed from the institution description, not necessarily fully reviewed. Collection records may encompass many unexamined objects.
+- **us-georgia-muslims-guide** — [Muslims in Early Georgia](https://libguides.ccga.edu/muslims/introduction) (scholarly_lead; seed; College of Coastal Georgia; reference: pending). Secondary context for Bilali and Salih Bilali. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **jm-watara** — [Abu Bakr al-Siddiq Watara autobiography textual history](https://escholarship.org/content/qt4385015t/qt4385015t.pdf#page=61) (scholarly_lead; seed; UC eScholarship; reference: pending). Locate original textual witnesses; reported Timbuktu/Djenné links. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **sn-ml-eap1245** — [Pulaar Islamic texts of Taal families](https://searcharchives.bl.uk/?f%5Bproject_collections_ssim%5D%5B%5D=Pulaar+Islamic+Texts%3A+Six+Archives+of+the+Taal+Families+in+Senegal+and+Mali&f%5Brelated_places_ssim%5D%5B%5D=Mali%2C+Africa&per_page=100) (catalogue; seed; British Library EAP; reference: EAP1245). Collect dates, item IDs and scan access; later materials are comparative only. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **ml-hmml-wangari** — [Al-Wangari Library](https://hmml.org/collections/repositories/mali/biblioth%C3%A8que-des-manuscrits-al-wangari/) (digitized_collection; seed; HMML; reference: ELIT WAN). Arabic, Fulfulde etc; do not infer any sample's language. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **ml-hmml-haidara** — [Mamma Haidara Library](https://hmml.org/collections/repositories/mali/mamma-haidara-library/) (digitized_collection; seed; HMML; reference: SAV BMH). Large collection, cataloguing incomplete; compare item date and language. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **ml-hmml-ben-said** — [Aboubacar Ben Said Library](https://hmml.org/collections/repositories/mali/aboubacar-ben-said-library/) (digitized_collection; seed; HMML; reference: SAV ABS). Arabic and other languages; item-level filtering. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **ml-djenne** — [Old Towns of Djenné](https://whc.unesco.org/en/list/116) (contextual_site; seed; UNESCO; reference: 116). Archaeological layers have distinct dates; do not label all Islamic. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **ml-timbuktu** — [Timbuktu](https://whc.unesco.org/en/list/119) (contextual_site; seed; UNESCO; reference: 119). Islamic architecture and historical setting. Rights: Not independently cleared for reuse; link only and verify institution terms.
+- **sn-mr-eap1245-boghe** — [Pulaar Taal family archives: Boghe filter](https://searcharchives.bl.uk/?f%5Bproject_collections_ssim%5D%5B%5D=Pulaar+Islamic+Texts%3A+Six+Archives+of+the+Taal+Families+in+Senegal+and+Mali&f%5Brelated_places_ssim%5D%5B%5D=Boghe%2C+Mauritania&per_page=10) (catalogue; catalogued; British Library EAP; reference: EAP1245). Geographic relevance filter, not origin; later Taal texts not automatically evidence of earlier American connections. Rights: Link only; check item-level rights and access before reuse.
+- **ml-hmml-kontao** — [Mamadou Kontao Family Library, Djenné](https://hmml.org/collections/repositories/mali/mamadou-kontao-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Family collection digitized; online access/rights per item, no diaspora lineage established. Rights: Link only; check item-level rights and access before reuse.
+- **ml-hmml-nioumanta** — [Aîchata Nioumanta Family Library, Djenné](https://hmml.org/collections/repositories/mali/a%C3%AEchata-nioumanta-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative scholarly context; identify work date separately from witness. Rights: Link only; check item-level rights and access before reuse.
+- **ml-hmml-toure** — [Hasseye Toure Family Library, Djenné](https://hmml.org/collections/repositories/mali/hasseye-toure-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative corpus; verify item metadata and permissions. Rights: Link only; check item-level rights and access before reuse.
+- **ml-hmml-sidibe** — [Thioucoury Sidibe Family Library, Djenné](https://hmml.org/collections/repositories/mali/thioucoury-sidibe-family-library/) (digitized_collection; catalogued; HMML; reference: pending). Comparative corpus; verify item metadata and permissions. Rights: Link only; check item-level rights and access before reuse.
+
+## Contributor deliverable
+
+5 primary catalogued items with shelfmarks, work/witness dates, languages and rights.
+
+- Add individual item metadata in `data/sources.jsonl` before making historical assertions.
+- Log exact search expression, date, repository, result identifiers, access status and negative results.
+- Cite original page/folio and source-language text; keep translations separate and request qualified human review.
+- Record uncertainty, possible alternative explanation, and permissions. No identity inferred from name, language, geography or occupation alone.
+- Run `python3 scripts/validate.py` and `python3 -m unittest discover -s tests`.

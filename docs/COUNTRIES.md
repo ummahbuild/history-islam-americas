@@ -1,5 +1,7 @@
 # Country research coverage
 
+**Expanded research:** see [country and territory dossiers](countries/README.md) for source-by-source breakdowns with local-language search terms and contributor deliverables.
+
 The registry is deliberately incomplete. Country codes denote relevance, not nationality or religion. Run `python3 scripts/find_sources.py --country <ISO code>`. Item-level records, digitized collections, contextual heritage and unverified leads are distinguished.
 
 | Country or region | Starting evidence / next task |
