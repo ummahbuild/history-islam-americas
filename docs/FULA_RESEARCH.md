@@ -33,3 +33,11 @@ Fuuta Jalon (Guinea), Fuuta Tooro (Senegal/Mauritania), Bundu (Senegambia), Mass
 6. Record contradiction and non-match; use the diaspora connection registry for qualified contexts rather than automated genealogical linkage.
 
 Additional search queues: Guinea-Bissau and Casamance, Gambia/Bundu, Cameroon/Adamawa, Niger and northern Ghana; only add actual catalogued items or explicitly labelled leads. No primary manuscript new to those specific jurisdictions established in this batch.
+
+## Follow-up: item-level comparative witnesses
+- [EAP1042/21/12](https://searcharchives.bl.uk/catalog/040-003460173) includes a Fuuta Jalon Ajami letter among multilingual material; 10 TIFFs. [EAP1042/21/10](https://searcharchives.bl.uk/catalog/040-003460171) has 13 TIFFs. Senegal custody, Guinea linguistic relevance only.
+- [AODL Ajami](https://aodl.org/islamictolerance/ajami/) offers original texts, recitations and translations. The indexed items 205-770-5, -9 and -10 are modern comparative witnesses; Boubacar Diallo's biography supplies a modern Guinea–Senegal link, not an Atlantic-era relationship.
+- EAP1245/4/1–10 is now indexed individually, including nine new records. Dates and author/scribe roles must be verified, and catalogue script labels can be erroneous.
+- Koniakari: /3/1 and /3/2, and Dakar /2/5, are digitized witnesses. Resolve the questionable 1786 attribution and 1829 Rimah date rather than treating metadata as established chronology.
+- Ségou: [BnF authority](https://catalogue.bnf.fr/ark:/12148/cb17880494f) and [1985 inventory](https://www.cnrseditions.fr/catalogue/histoire/inventaire-de-la-bibliotheque-umarienne-de-segou/) point to the Umarian library. Its seizure in 1890 and transfer to BnF must be recorded as provenance; consult exact shelfmarks, microfilms and access policies before claims.
+- Guinea: recent [preservation reporting](https://apnews.com/article/c8ab789bd7031f6a11093d5264ea4910) describes differing views of the proposed public collection and family custody. Prioritize community ownership, local consent and access terms. No public disclosure of additional private manuscript locations.

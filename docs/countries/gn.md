@@ -23,9 +23,9 @@ Boston University; EAP; manuscript owners and local scholars (not confirmed part
 | Access class | Count |
 |---|---:|
 | catalogue | 4 |
-| contextual_site | 1 |
+| contextual_site | 2 |
 | digitized_collection | 1 |
-| digitized_item | 23 |
+| digitized_item | 27 |
 | scholarly_lead | 1 |
 
 ### Source links
@@ -68,6 +68,15 @@ An item marked digitized is indexed from the institution description, not necess
 
 - **gn-bnf-marty-1921** — [L’Islam en Guinée: Fouta-Diallon, 1921](https://gallica.bnf.fr/ark:/12148/bpt6k91426v) (digitized_item; Bibliothèque nationale de France; bpt6k91426v). French colonial-era study of Fuuta Jalon, not unmediated Muslim testimony. Use only critically; BnF Gallica handle reported by Africa Commons.
 - **gn-sn-bu-african-ajami** — [African Ajami Library access guide](https://www.bu.edu/africa/research/projects/african-ajami/) (catalogue; Boston University; identifier pending). Guide to OpenBU and digitization projects; original 2015/2016 records may be alternate representations of NEH selections. Verify handle identity; do not duplicate scans.
+
+
+## Follow-up: exact source witnesses and retrieval leads
+
+- **ml-eap1245-rimah** — [Al-Rimah, MadaniMali witness](https://searcharchives.bl.uk/catalog/040-004253853) (digitized_item; British Library EAP; EAP1245/3/2). 513 TIFFs. Catalogue attributes to al-Hajj Umar Taal and dates 1244 AH/1829; investigate composition versus copy dating and attribution. Collection from Mali; Futa regional relevance does not establish manuscript origin in Guinea.
+- **sn-eap1042-bayo-multilingual-ii** — [Collection of Multilingual Texts II](https://searcharchives.bl.uk/catalog/040-003460171) (digitized_item; British Library EAP; EAP1042/21/10). 13 TIFF images; mixed Arabic, Mandinka and Fuuta Jalon Ajami, recorded as 20th century. Verify individual text boundaries and language; Senegal custody.
+- **sn-aodl-ajami-9** — [Virtues of a Good Muslim, Boubacar Diallo](https://aodl.org/islamictolerance/ajami/text.php/kid=205-770-9/) (digitized_item; African Online Digital Library / Ajami in the Senegambia; 205-770-9). 4 pages, date unknown; scholar biography records relocation from Guinea to Senegal in the 1970s; Fuuta Jalon Pular speaker, though gallery labels Pulaar. Modern comparison. No historical Atlantic linkage.
+- **gn-manuscript-preservation-2026** — [Guinea manuscript preservation and family custody debate](https://apnews.com/article/c8ab789bd7031f6a11093d5264ea4910) (contextual_site; Associated Press; no shelfmark). December 2026 reporting of preservation initiative and family concerns; contemporary context only. Do not enumerate private locations or approach custodians without consent.
+- **sn-eap1042-mixed-ajami** — [Collection of Multilingual Ephemeral Texts III, including a Fuuta Jalon Ajami letter](https://searcharchives.bl.uk/catalog/040-003460173) (digitized_item; British Library EAP; EAP1042/21/12). EAP1042/21/12: 10 TIFF images; 20th-century Arabic, Mandinka, Fuuta Jalon Ajami; contains a letter in Pular, prayers and notes. Preserved in Senegal; no Guinean origin claim or Atlantic linkage.
 
 ## Contributor deliverable
 

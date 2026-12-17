@@ -104,3 +104,6 @@ Use the stable record ID, original institution/item identifier, URL, and the rel
 ## License
 
 Original project code and documentation: MIT (see [LICENSE](LICENSE)). Third-party archives, scans, scholarship, translations and data are **not** relicensed; their own permissions apply. See [rights policy](docs/EVIDENCE_AND_RIGHTS.md). Contributions must respect descendant communities and archival custodians.
+
+## Current follow-up research
+Seven new [country-specific tasks](docs/CONTRIBUTOR_QUEUE.md#follow-up-item-and-archive-retrieval) focus on Fuuta Jalon/Pulaar manuscripts in Guinea, Senegal and Mali and original returnee records in Benin, Nigeria, Ghana and Togo. See [Fula research](docs/FULA_RESEARCH.md#follow-up-item-level-comparative-witnesses) and [returnee witness matrix](docs/BRAZIL_WEST_AFRICA_RETURN.md#country-by-country-original-witness-retrieval-matrix). We distinguish modern comparative material, digitized historical objects, and citations to originals still requiring retrieval.

@@ -46,3 +46,6 @@ See [archive playbook](ARCHIVE_PLAYBOOK.md) for further classes of primary mater
 ## Fula and return migration
 
 See [item-level Fula manuscript table](FULA_RESEARCH.md) and [Brazil–West Africa documentary retrieval plan](BRAZIL_WEST_AFRICA_RETURN.md), including EAP1245 Taal copies, EAP387 Fulfulde poetry, original Salvador map, mosque photographs and colonial publications. Direct individual returnee passports and wills remain retrieval tasks.
+
+## Latest source-level additions
+See [Fula research](FULA_RESEARCH.md), [returnee research](BRAZIL_WEST_AFRICA_RETURN.md) and the updated country dossiers. EAP1245/4/1–10, EAP1245/3/1–2, EAP1245/2/5, EAP1042/21/10–12 and three AODL text items are indexed with item-level links (not independently transcribed). The registry separately records cited manumission, passport, Crown Grant, mission and civil court records that need original retrieval.

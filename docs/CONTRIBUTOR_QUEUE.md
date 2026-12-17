@@ -74,3 +74,12 @@ Updated 2026-12-18. These are live issues, not completed research. Pick one boun
 - [#49 Bahia passport and returnee record inventory](https://github.com/ummahbuild/history-islam-americas/issues/49)
 - [#50 Afro-Brazilian mosque heritage Benin and Nigeria](https://github.com/ummahbuild/history-islam-americas/issues/50)
 - [#51 Saliu Salvador Ramos das Neves primary records](https://github.com/ummahbuild/history-islam-americas/issues/51)
+
+## Follow-up: item and archive retrieval
+- [#52 Guinea: Fuuta Jalon language witnesses](https://github.com/ummahbuild/history-islam-americas/issues/52)
+- [#53 Senegal: EAP1245 poems](https://github.com/ummahbuild/history-islam-americas/issues/53)
+- [#54 Mali: Koniakari dating and Ségou inventory](https://github.com/ummahbuild/history-islam-americas/issues/54)
+- [#55 Benin: Agoué and Ouidah registers](https://github.com/ummahbuild/history-islam-americas/issues/55)
+- [#56 Nigeria: Salvador and Grillo primary witnesses](https://github.com/ummahbuild/history-islam-americas/issues/56)
+- [#57 Ghana: Tabom court files](https://github.com/ummahbuild/history-islam-americas/issues/57)
+- [#58 Togo: Olympio petition and returnee evidence](https://github.com/ummahbuild/history-islam-americas/issues/58)

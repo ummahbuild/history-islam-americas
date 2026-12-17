@@ -25,7 +25,7 @@ National Archives Kaduna; British Library EAP; BU (not confirmed partners).
 | catalogue | 4 |
 | digitized_collection | 2 |
 | digitized_item | 7 |
-| scholarly_lead | 7 |
+| scholarly_lead | 16 |
 
 ### Source links
 
@@ -57,6 +57,19 @@ An item marked digitized is indexed from the institution description, not necess
 - **br-ng-bj-sn-yale-mosques** — [Transcontinental genealogy of the Afro-Brazilian mosque](https://mavcor.yale.edu/mavcor-journal/transcontinental-genealogy-afro-brazilian-mosque) (scholarly_lead; Yale MAVCOR; identifier pending). Ayodeji Ogunnaike study with historic and contemporary photographs; Senegal architectural transmission remains unresolved.
 - **tg-bj-reverse-diaspora** — [Reverse Diaspora across the Black Atlantic](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E4DC23E7EA8878490CEFDF51B82A891D/S2052261425100056a.pdf/reverse-diaspora-across-the-black-atlantic-the-brazilian-returnees-in-francophone-african-fiction.pdf) (scholarly_lead; Cambridge Journal of Postcolonial Literary Inquiry; 10.1017/pli.2025.10005). Regional returnee context with Togo and Benin; fiction analysis and archival references, not individual Muslim primary evidence.
 - **br-ng-us-turner-papers** — [Lorenzo Dow Turner Papers](https://sova.si.edu/record/ACMA.06-017) (catalogue; Smithsonian Anacostia Community Museum Archives; ACMA.06-017). Original photographs, sound recordings, notes and correspondence; Bahia and Nigeria series. Locate item access and permission, not assumed direct Fula links.
+
+
+## Follow-up: exact source witnesses and retrieval leads
+
+- **br-ng-salvador-manumission** — [Salvador manumission, 26 August 1840](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; APEB; LN 269, fols. 36v–37). Castillo/Mann fn 32; locate deed and compare names and dates. Citation only: original not independently viewed.
+- **br-ng-monteiro-passport** — [Pompeu Monteiro and companions, 18 March 1856](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; APEB; RP Maço 5896, fol. 355). Castillo/Mann fn 58; passport evidence alone does not establish arrival or faith. Citation only: original not independently viewed.
+- **br-ng-porcina-passport** — [Porcina passport record, 9 March 1857](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; APEB; RP Maço 5896, fol. 384v). Castillo/Mann fn 51; compare household witness and names. Citation only: original not independently viewed.
+- **br-ng-pursina-manumission** — [Pursina manumission](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; APEB; LN 329, fols. 80–80v). Castillo/Mann fn 51; compare spelling independently. Citation only: original not independently viewed.
+- **ng-salvador-crown-grant** — [Salvador Ramos das Neves Crown Grant, April 1865](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; Lagos Directorate of Land Registry; Register of Crown Grants vol. 1 pt. 2). Castillo/Mann fn 81; request exact page, grant number and authorized copy. Citation only: original not independently viewed.
+- **br-ng-grillo-passport** — [Ventura Grillo passport request, 2 April 1859](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; APEB; Maço 6365). Castillo/Mann fn 83; compare independent Lagos land grant and Momo alias. Citation only: original not independently viewed.
+- **ng-grillo-grant** — [Ventura Grillo Crown Grant, 1865](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; Lagos Directorate of Land Registry; Register of Crown Grants vol. 1 pt. 2). Castillo/Mann fn 83; retrieve exact page and identity witnesses. Citation only: original not independently viewed.
+- **ng-salvador-will** — [Saliu Salvador will, 8 October 1895](https://www.cambridge.org/core/journals/history-in-africa/article/saliu-salvador-ramos-das-neves-a-nineteenthcentury-yoruba-muslim-in-the-black-atlantic/5CD5F7E8D5C1EBDCB86A5265BFB13055) (scholarly_lead; Family-held witness cited by Castillo/Mann; Will dated 1895-10-08). Castillo/Mann fn 51; consent before any retrieval or reproduction; no private family details. Citation only: original not independently viewed.
+- **bj-gh-strickrodt-diaspora** — [Brazilian diaspora to West Africa, regional archival context](https://www.academia.edu/164949532/AfricAmericas_itineraries_dialogues_and_sounds) (scholarly_lead; Silke Strickrodt / AfricAmericas; no shelfmark). Chapter identifies Muslim returnee settlements in Agoué and Accra; verify original evidence and locate publisher version; no claim of universal returnee religion.
 
 ## Contributor deliverable
 

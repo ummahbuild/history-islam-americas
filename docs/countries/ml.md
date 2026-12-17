@@ -22,10 +22,10 @@ HMML; SAVAMA-DCI; EAP; family custodians (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| catalogue | 3 |
+| catalogue | 5 |
 | contextual_site | 2 |
 | digitized_collection | 8 |
-| digitized_item | 2 |
+| digitized_item | 6 |
 | scholarly_lead | 2 |
 
 ### Source links
@@ -51,6 +51,16 @@ An item marked digitized is indexed from the institution description, not necess
 - **sn-eap1245-jawahir** — [Jawahir al-Maʿani, Haalpulaar manuscript witness](https://searcharchives.bl.uk/catalog/040-004253849) (digitized_item; British Library EAP / Taal family collections; EAP1245/2/7). 516 TIFFs; custodian reports Fulani scholarly copy and local Haalpulaar style. Catalogue 1799? may refer to underlying text; verify physical witness date.
 - **ml-eap1245-muwatta** — [Al-Muwatta, manuscript attributed to Umar Taal tradition](https://searcharchives.bl.uk/catalog/040-004253854) (digitized_item; British Library EAP / Taal family collections; EAP1245/3/3). 345 TIFFs per parent finding aid. Catalogue attributes copy to Umar Taal yet dates record 1901; resolve colophon and dating discrepancy rather than assert autograph. Compare Maliki education and law; not proof of Bilali lineage.
 - **gh-ng-sn-ml-nwu-arabic** — [Herskovits Arabic manuscripts from West Africa](https://libguides.northwestern.edu/arabic-manuscripts) (catalogue; Northwestern University Herskovits Library; identifier pending). Over 5,000 Arabic-script materials including Fulfulde, Hausa and Wolof; University of Ghana subgroup and partial digitization. Resolve actual item IDs before claiming digital access.
+
+
+## Follow-up: exact source witnesses and retrieval leads
+
+- **ml-eap1245-madani-second** — [Bābun wahuwa juz sāni minal majmu’u](https://searcharchives.bl.uk/catalog/040-004253852) (digitized_item; British Library EAP; EAP1245/3/1). 290 TIFFs; manuscript dated 1898 in catalogue, attributed to Muhammad bun Muhammad bun al-Masri, scribe unknown. Koniakari collection; not a Fula-language authorship claim.
+- **ml-eap1245-rimah** — [Al-Rimah, MadaniMali witness](https://searcharchives.bl.uk/catalog/040-004253853) (digitized_item; British Library EAP; EAP1245/3/2). 513 TIFFs. Catalogue attributes to al-Hajj Umar Taal and dates 1244 AH/1829; investigate composition versus copy dating and attribution. Collection from Mali; Futa regional relevance does not establish manuscript origin in Guinea.
+- **sn-eap1245-mawdudi** — [Sharh Tuhfat al-Mawdudi, attributed Taal-family witness](https://searcharchives.bl.uk/catalog/040-004253847) (digitized_item; British Library EAP; EAP1245/2/5). 354 TIFFs. Catalogue reports 1201 AH/1786 and uncertain attribution to Umar Taal or a follower; chronology is suspect and requires colophon review. No authorship assertion.
+- **ml-bnf-segou-authority** — [Bibliothèque de Ségou authority record](https://catalogue.bnf.fr/ark:/12148/cb17880494f) (catalogue; Bibliothèque nationale de France; cb17880494f). Authority record for historical library; collection seized 1890, held at BnF since 1892 per authority. Seek original manuscripts and 1985 inventory; distinguish provenance from current custody.
+- **ml-segou-inventory** — [Inventaire de la bibliothèque umarienne de Ségou](https://www.cnrseditions.fr/catalogue/histoire/inventaire-de-la-bibliotheque-umarienne-de-segou/) (catalogue; CNRS Éditions / BnF; 1985 inventory). Inventory by Ghali, Mahibou and Brenner. Locate exact entries and crosswalk BnF/microfilm; not a digitized primary manuscript.
+- **ml-nypl-ahmadou-1872** — [Ahmadou, ruler of Ségou, historical print](https://old-digitalcollections.nypl.org/items/510d47dc-8118-a3d9-e040-e00a18064a99) (digitized_item; NYPL Schomburg Center; Image ID 1103897). 1872 printed depiction attributed in catalogue to Eugène Mage; not a photograph or self-portrait. Institutional result lists downloads; legacy viewer could not be opened during review.
 
 ## Contributor deliverable
 

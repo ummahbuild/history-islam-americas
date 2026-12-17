@@ -59,3 +59,8 @@ Never interpret a negative search as proof that no historical record exists. Rec
 - Portuguese passport searches identified APEB digitization and UNESCO nomination, plus FamilySearch guide and two theses. Full images/access and competing end dates unresolved.
 - Bahia–Lagos: Saliu study and exact footnote shelfmarks; original 1851 map digital record; 1891 Lagos survey reproduced in research.
 - Mosque material evidence: Yale object page with BM photograph, 1894 reproduction, IWAC historic Benin press and modern image collection. Ghana community interview/architecture; Togo direct Muslim-specific primary artifact not located.
+
+## 2026-12-18: item-level Fula and returnee witnesses
+- British Library interim catalogue: exact EAP1245/4/1–10 (except /4/5 previously seeded), /3/1–2, /2/5 and EAP1042/21/10, /21/12; explicit image counts and links. Upgraded /21/12 from catalogue to digitized item. Images not independently inspected.
+- AODL: Fula language pages and three original text galleries; note site archived and authorship/reader discrepancy on Fulakunda item. BnF Ségou authority and inventory, NYPL legacy viewer not opened (search record supports 1872 print).
+- Castillo/Mann, Moreira, Essien, Amos and Strickrodt: exact cited witnesses added as scholarly leads, never original scans. No new direct Muslim-returnee primary image verified for Ghana, Benin or Togo. No direct Fula kinship/returnee links inferred.
