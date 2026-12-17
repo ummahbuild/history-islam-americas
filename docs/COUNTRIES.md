@@ -11,6 +11,7 @@ The registry is deliberately incomplete. Country codes denote relevance, not nat
 | Brazil (BR) | APEB REMA, Mendes inventory, Bahia/Rio archival context; obtain exact AtoM record IDs and authorized originals. |
 | Jamaica (JM) | Kabā and Watara manuscripts/letters; original shelfmarks and scans outstanding. |
 | Cuba (CU) | Trace reported early parish and ship records, seek original Spanish archives. |
+| Dominican Republic (DO) | 1577 Isabel de Mesa licence in AGI; establish whether authorized movement occurred, and distinguish Morisco classification from faith. |
 | Haiti (HT) | Locate original Mackandal historical accounts; reported religion/origins disputed. |
 | Trinidad and Tobago (TT) | Mohammed Bath historical community lead; distinct later indenture. |
 | Guyana (GY) | Historical Berbice account and archives; locate original Arabic writing if extant. |
@@ -24,4 +25,4 @@ The registry is deliberately incomplete. Country codes denote relevance, not nat
 | Gambia (GM) | Ayuba Diallo historical sources and public heritage context; specific routes need evidence. |
 | Sierra Leone (SL), UK (GB) | Liberated African registers and historical institutional collections; no religion inference from names. |
 
-Remaining research queues: Dominican Republic, Puerto Rico, Antigua, Grenada, Saint Lucia, Saint Vincent, Belize, Canada, Argentina, Uruguay, Chile, Peru, Guinea-Bissau, Nigeria, Niger, Burkina Faso and Ghana. No claim of a newly located Muslim artifact in those places yet. Search in local languages and document negative results.
+Remaining research queues: Puerto Rico, Antigua, Grenada, Saint Lucia, Saint Vincent, Belize, Canada, Argentina, Uruguay, Chile, Peru, Guinea-Bissau, Nigeria, Niger, Burkina Faso and Ghana. No claim of a newly located Muslim artifact in those places yet. Search in local languages and document negative results.

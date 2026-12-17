@@ -23,7 +23,7 @@ Library of Congress; Liberian archival custodians (not confirmed partners).
 | Access class | Count |
 |---|---:|
 | catalogue | 1 |
-| digitized_item | 5 |
+| digitized_item | 8 |
 
 ### Source links
 
@@ -34,6 +34,13 @@ An item marked digitized is indexed from the institution description, not necess
 - **lr-loc-dwight-letters** — [Letters to Theodore Dwight from Bird, Benson and Roberts, 1860–1863](https://www.loc.gov/item/2018662625/) (digitized_item; catalogued; Library of Congress; reference: 2018662625). Grouped witness, possible overlap with individually catalogued letters; no duplicate person claims. Rights: LOC states Omar ibn Said Collection public domain; credit African and Middle Eastern Division, Omar Ibn Said Collection; honor cultural context.
 - **lr-loc-dukur-creation** — [Faṣl fī uṣūl khalq ibrāʼ Adam](https://www.loc.gov/item/2018371865/) (digitized_item; catalogued; Library of Congress; reference: 2018371865). Arabic work attributed to Muḥammad Dukur, dated 1855; trace transmission separately from place of writing. Rights: LOC states Omar ibn Said Collection public domain; credit African and Middle Eastern Division, Omar Ibn Said Collection; honor cultural context.
 - **lr-loc-dekr-letter** — [Letter by Mohammed Dekr sent through President Roberts](https://www.loc.gov/item/2018371868/) (digitized_item; catalogued; Library of Congress; reference: 2018371868). Arabic letter dated approximately 1850–56 per catalogue; variant names Dukur/Dekr require authority control. Rights: LOC states Omar ibn Said Collection public domain; credit African and Middle Eastern Division, Omar Ibn Said Collection; honor cultural context.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **lr-loc-dukur-china** — [Arabic manuscript containing a description of China](https://www.loc.gov/item/2018371880/) (digitized_item; Library of Congress; 2018371880). LOC attributes authorship to Muhammad Dukur, notes written in Liberia and transmitted via Roberts; 20 images; no evidence of travel to China.
+- **lr-loc-origin-translation** — [Origin of man, Isaac Bird translation](https://www.loc.gov/item/2018662611/) (digitized_item; Library of Congress; 2018662611). English witness to Dukur text, 14 pages; historical translation separate from Arabic manuscript.
+- **lr-loc-dukur-extracts** — [Extracts from an Arabic manuscript of eighteen pages, 1865](https://www.loc.gov/item/2018662629/) (digitized_item; Library of Congress; 2018662629). Galley proof excerpts related to Dukur and China; colonial ethnonym and provenance require reconciliation, not proof of Fula identity.
+
 
 ## Contributor deliverable
 

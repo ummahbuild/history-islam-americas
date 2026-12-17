@@ -24,7 +24,8 @@ Gallica BnF; dLOC; ANOM; Haitian archival custodians (not confirmed partners).
 |---|---:|
 | catalogue | 2 |
 | digitized_collection | 2 |
-| scholarly_lead | 1 |
+| digitized_item | 1 |
+| scholarly_lead | 2 |
 
 ### Source links
 
@@ -34,6 +35,12 @@ An item marked digitized is indexed from the institution description, not necess
 - **ht-mawon-ads** — [Maroons of Saint-Domingue index](https://rasanblaj.ht/mawon) (catalogue; catalogued; Rasanblaj; reference: pending). Discovery index for runaway notices; verify source date and original paper; provenance labels are unstable. Rights: Link only; check item-level rights and access before reuse.
 - **ht-loc-journal** — [Journal des révolutions de la partie française de Saint-Domingue](https://www.loc.gov/item/sn85054706/) (catalogue; catalogued; Library of Congress; reference: sn85054706). 1793–94 newspaper catalogue; locate issues and scans; not direct Muslim evidence. Rights: Link only; check item-level rights and access before reuse.
 - **caribbean-dloc-newspapers** — [Caribbean Newspaper Digital Collection](https://www.dloc.com/cndl) (digitized_collection; catalogued; Digital Library of the Caribbean; reference: pending). Search languages and historical island names; verify country/date holdings rather than assume exhaustive coverage. Rights: Link only; check item-level rights and access before reuse.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **do-ht-agi-isabel-mesa** — [Royal licence concerning Isabel de Mesa, 1577 (copy)](https://pares.mcu.es/ParesBusquedas20/catalogo/description/7248018) (digitized_item; Archivo General de Indias / PARES; CONTADURIA,241,N.109). Two leaves, copy compared with original dated 27 April 1577; licence to take an enslaved woman classified Morisca to Hispaniola. Does not prove arrival, self-identification or continued Islamic practice.
+- **americas-cook-forbidden-passages** — [Forbidden Passages: Muslims and Moriscos in Colonial Spanish America](https://www.pennpress.org/9780812248241/forbidden-passages/) (scholarly_lead; University of Pennsylvania Press; ISBN 9780812248241). Karoline Cook book based on judicial cases; follow footnotes to physical records; not direct primary evidence.
+
 
 ## Contributor deliverable
 

@@ -34,3 +34,11 @@ A prioritized route to original documents and historical witnesses. Confidence h
 - [1977 Muslim Standard issue 18](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No18_Apr_1977.pdf): primary evidence of community discourse in 1977, not firsthand evidence of slave-era events.
 
 See [archive playbook](ARCHIVE_PLAYBOOK.md) for further classes of primary material. General slave registers, films and historical overviews are not themselves proof of an individual's Islamic practice.
+
+## Further retrieved catalogue records
+
+- [Isabel de Mesa licence](https://pares.mcu.es/ParesBusquedas20/catalogo/description/7248018), CONTADURIA,241,N.109: digitized 1577 Hispaniola documentation; no proof of arrival or personal faith.
+- [New Spain instructions](https://pares.mcu.es/ParesBusquedas20/catalogo/description/12695753/imprimir), MEXICO,1089,L.5,F.194V-209V: 1568, chapter 34; find the earlier 1543 provision.
+- [Liberated African registers](https://searcharchives.bl.uk/catalog/036-002766996), EAP443/1/17: research-only digital series with individual volume records.
+- [Dukur Arabic witness describing China](https://www.loc.gov/item/2018371880/), [Bird translation of Origin of Man](https://www.loc.gov/item/2018662611/), [1865 printed extracts](https://www.loc.gov/item/2018662629/), [Dwight preface](https://www.loc.gov/item/2018662627/): separate textual artifacts and representations associated with Liberia and US archival networks, not additional Omar autograph manuscripts.
+- [Muhammad Ali letter, ca. 1968](https://nmaahc.si.edu/object/nmaahc_2018.75ab): personal religious account in a later era; review original and rights before quoting.

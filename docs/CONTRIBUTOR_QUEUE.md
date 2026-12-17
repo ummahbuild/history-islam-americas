@@ -57,3 +57,10 @@ Updated 2026-12-18. These are live issues, not completed research. Pick one boun
 - [#38 Displaced Bahia manuscripts: Brazil, France and Portugal](https://github.com/ummahbuild/history-islam-americas/issues/38)
 - [#39 Trinidad MS 2683: verify catalogue and retrieve manuscript images](https://github.com/ummahbuild/history-islam-americas/issues/39)
 - [#40 Specialist expertise and existing digital heritage initiatives](https://github.com/ummahbuild/history-islam-americas/issues/40)
+
+## Additional Iberian Atlantic and register projects
+
+- [#42 Isabel de Mesa licence, Hispaniola 1577](https://github.com/ummahbuild/history-islam-americas/issues/42)
+- [#43 Locate the 1543 provision and New Spain witnesses](https://github.com/ummahbuild/history-islam-americas/issues/43)
+- [#44 Sierra Leone liberated African register inventory](https://github.com/ummahbuild/history-islam-americas/issues/44)
+- [#41 Caribbean post-emancipation Muslim community evidence](https://github.com/ummahbuild/history-islam-americas/issues/41)

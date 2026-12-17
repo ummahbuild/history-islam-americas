@@ -169,6 +169,34 @@
       "scope": "Colonial period through modern US history",
       "use": "Kambiz GhaneaBassiri overview; not primary material.",
       "type": "scholarly_lead"
+    },
+    {
+      "name": "PARES — Portal de Archivos Españoles",
+      "url": "https://pares.mcu.es/",
+      "scope": "Spanish Imperial archives, especially Archivo General de Indias",
+      "use": "Use original record IDs and shelfmarks; distinguish index from digital images; verify rights and attribution.",
+      "type": "archive"
+    },
+    {
+      "name": "Sierra Leone Public Archives",
+      "url": "https://sierraleonepublicarchives.gov.sl/Public/about.php",
+      "scope": "Local custodians and EAP digitization projects",
+      "use": "Consult research-only BL copies and local archive access; confirm permissions.",
+      "type": "archive"
+    },
+    {
+      "name": "National Archives of Trinidad and Tobago",
+      "url": "https://www.natt.gov.tt/node/154",
+      "scope": "Indenture, emancipation and national archives",
+      "use": "Start with fonds and volume inventories; confirm access to original records.",
+      "type": "archive"
+    },
+    {
+      "name": "National Archives of Guyana",
+      "url": "https://nationalarchives.gov.gy/indian-immigration/",
+      "scope": "Indian immigration registers and certificates",
+      "use": "Request original record and registration number; do not infer religion.",
+      "type": "archive"
     }
   ],
   "experts": [
@@ -290,6 +318,20 @@
       "profile_url": "https://www.kenchitwood.com/academic-work",
       "relevant_work": "Islam in the Caribbean; Latin American Muslim communities",
       "potential_review_area": "Regional scope and distinctions between historical and contemporary communities"
+    },
+    {
+      "name": "Karoline P. Cook",
+      "research_context": "Royal Holloway; Iberian Atlantic history and Morisco diaspora",
+      "profile_url": "https://pure.royalholloway.ac.uk/en/persons/karoline-cook/",
+      "relevant_work": "Forbidden Passages",
+      "potential_review_area": "Spanish colonial court records, migration restrictions, coerced conversion and Morisco classifications"
+    },
+    {
+      "name": "Aliyah Khan",
+      "research_context": "University of Michigan; Caribbean literature and Muslim diasporas",
+      "profile_url": "https://lsa.umich.edu/studying-religion/people/faculty/aliyah-khan.html",
+      "relevant_work": "Far from Mecca: Globalizing the Muslim Caribbean",
+      "potential_review_area": "Afro- and Indo-Muslim Caribbean history, literary evidence, gender and cultural memory"
     }
   ]
 }

@@ -22,7 +22,7 @@ Archivo General de la Nación Peru; PARES (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| catalogue | 1 |
+| catalogue | 2 |
 | contextual_site | 1 |
 
 ### Source links
@@ -30,6 +30,11 @@ Archivo General de la Nación Peru; PARES (not confirmed partners).
 An item marked digitized is indexed from the institution description, not necessarily fully reviewed. Collection records may encompass many unexamined objects.
 - **pe-agn-manumision** — [Manumisión digital repository subject index](https://fondosdocumentales.agn.gob.pe/index.php/manumision) (catalogue; catalogued; Archivo General de la Nación Peru; reference: pending). Includes individual historic correspondence about manumission; exact item image access pending. Rights: Link only; check item-level rights and access before reuse.
 - **pe-agn-cartas-libertad** — [100 cartas de libertad en los protocolos notariales del siglo XVII](https://www.gob.pe/institucion/agn/informes-publicaciones/3754103-100-cartas-de-libertad-en-los-protocolos-notariales-del-siglo-xvii) (contextual_site; catalogued; Archivo General de la Nación Peru; reference: pending). Edition of seventeenth-century Lima/Ica notarial texts; inspect transcriptions and reference originals. Rights: Link only; check item-level rights and access before reuse.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **pe-agi-moriscos-1589** — [Royal letter to viceroy of Peru, 1589](https://pares.mcu.es/ParesBusquedas20/catalogo/description/264961) (catalogue; Archivo General de Indias / PARES; INDIFERENTE,427,L.30,F.401R-403V). Crown appeal for donations citing European/Mediterranean conflicts, including Moriscos; colonial discourse, not proof of Muslims residing in Peru.
+
 
 ## Contributor deliverable
 

@@ -46,3 +46,10 @@ Never interpret a negative search as proof that no historical record exists. Rec
 - Trinidad: searched Arabic manuscript / Fula / Hiskett / Dobronravin; located published discussion of MS 2683; original catalogue and full scan remain outstanding.
 - Existing websites and experts: searched institutional, project and scholars' publicly available profiles; recorded scope and specialties separately from primary-source data. No affiliations or partnerships confirmed.
 - None of the above documents was fully transcribed or independently reviewed; archive links and secondary reports are retrieval leads.
+
+## 2026-12-18 follow-up
+- PARES: queries for morisca, reales cédulas, expulsión, Indias identified Isabel de Mesa's licence (7248018), the New Spain 1568 instructions (12695753), Peruvian royal letter (264961) and 1595 case lead (70320). Catalogue metadata only; obtain full images. No arrival or self-identified faith established.
+- Sierra Leone EAP443: found series and five volume records, all research-only; no individual-level extraction.
+- Trinidad, Guyana and Suriname: located government registers/inventories and indexes; distinguish original scans from finding aids and later migration.
+- LOC: six additional witness records, including Arabic description of China written in Liberia; no full transcription undertaken. Smithsonian: two later-era objects.
+- Published scholarly profiles for Karoline Cook and Aliyah Khan; no contact.

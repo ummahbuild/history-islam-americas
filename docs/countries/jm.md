@@ -26,7 +26,7 @@ Angus Library; Princeton; National Library of Jamaica; UK National Archives (not
 | contextual_site | 1 |
 | digitized_collection | 1 |
 | digitized_item | 1 |
-| scholarly_lead | 3 |
+| scholarly_lead | 5 |
 
 ### Source links
 
@@ -39,6 +39,12 @@ An item marked digitized is indexed from the institution description, not necess
 - **caribbean-dloc-newspapers** — [Caribbean Newspaper Digital Collection](https://www.dloc.com/cndl) (digitized_collection; catalogued; Digital Library of the Caribbean; reference: pending). Search languages and historical island names; verify country/date holdings rather than assume exhaustive coverage. Rights: Link only; check item-level rights and access before reuse.
 - **caribbean-tna-t71** — [T 71 slave registers and compensation claims](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/) (contextual_site; catalogued; UK National Archives; reference: T 71; AO 14; NDO 4). Registry and example; exact country coverage, folio and digitization require verification. Rights: Link only; check item-level rights and access before reuse.
 - **jm-princeton-madden-1835** — [R. R. Madden, A Twelvemonth's Residence in the West Indies (1835)](https://digital-collections.princeton.edu/i/twelvemonths-residence-west-indies/item/0957991e-2cfb-4915-8289-1b53916a4c34) (digitized_item; catalogued; Princeton University Library; reference: 0957991e-2cfb-4915-8289-1b53916a4c34). Historical edited witness; examine Abu Bakr narrative pages and compare versions; do not label as autograph. Rights: Link only; confirm archive terms before republication.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
+- **caribbean-khan-far-from-mecca** — [Far from Mecca: Globalizing the Muslim Caribbean](https://lsa.umich.edu/english/people/faculty/faculty-publications/2020/far-from-mecca--globalizing-the-muslim-caribbean.html) (scholarly_lead; University of Michigan publication profile; shelfmark pending). Aliyah Khan study of Caribbean Islam, literature, archives and music; follow sources to original witnesses.
+
 
 ## Contributor deliverable
 

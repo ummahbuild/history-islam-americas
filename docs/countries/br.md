@@ -26,7 +26,7 @@ APEB; Biblioteca Nacional; UNIFESP; Slave Societies Digital Archive (not confirm
 | contextual_site | 1 |
 | digitized_collection | 4 |
 | digitized_item | 1 |
-| scholarly_lead | 9 |
+| scholarly_lead | 10 |
 
 ### Source links
 
@@ -53,6 +53,11 @@ An item marked digitized is indexed from the institution description, not necess
 - **br-nina-rodrigues-corpus** — [Nina Rodrigues manuscript reproductions and descriptions](https://periodicos.unifesp.br/index.php/exilium/article/download/20693/14069/89518#page=10) (scholarly_lead; Originals reported missing; historical printed publication; reference: Exact original shelfmarks unresolved). Inventory distinguishes lost/unlocated originals and printed images, some mismatched descriptions; locate historical edition.
 - **br-tt-dobronravin-multilingual** — [Escritos multilíngues em caracteres árabes: novas fontes de Trinidad e Brasil](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Major philological guide for locating Caribbean and Brazilian originals; not the manuscript itself.
 - **br-dobronravin-literary** — [Não só mandingas: Qaṣīdat al-Burda, poesia ascética and Maqāmāt](https://periodicos.ufba.br/index.php/afroasia/article/view/22476) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Literary provenance and textual comparison leads, not direct claim of same school.
+
+
+### December 18 expansion: archival witnesses and research leads
+
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
 
 
 ## Contributor deliverable

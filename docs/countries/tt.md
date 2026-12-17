@@ -22,11 +22,11 @@ UK National Archives; National Archives of Trinidad and Tobago; dLOC; UNESCO (no
 
 | Access class | Count |
 |---|---:|
-| catalogue | 1 |
+| catalogue | 3 |
 | contextual_site | 2 |
 | digitized_collection | 1 |
 | digitized_item | 2 |
-| scholarly_lead | 3 |
+| scholarly_lead | 5 |
 
 ### Source links
 
@@ -43,6 +43,14 @@ An item marked digitized is indexed from the institution description, not necess
 - **br-tt-dobronravin-multilingual** — [Escritos multilíngues em caracteres árabes: novas fontes de Trinidad e Brasil](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Major philological guide for locating Caribbean and Brazilian originals; not the manuscript itself.
 - **tt-muslim-standard-1977** — [The Muslim Standard, issue 18 April 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No18_Apr_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.18 April 1977). Historical community periodical and retrospective account; periodical itself primary evidence for 1977, not contemporary evidence of slave era.
 - **tt-muslim-standard-1977-oct** — [The Muslim Standard, issue 24 October 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No24_Oct_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.24 October 1977). Community periodical, inspect specific page/date and copyrights.
+
+
+### December 18 expansion: archival witnesses and research leads
+
+- **tt-natt-indenture-registers** — [Indian Indentureship General Registers, 1845–1917](https://h.natt.gov.tt/node/260) (catalogue; National Archives of Trinidad and Tobago; TT NATT IM 2). Archival fonds includes personal and estate details; confirm volume and page access; not a list of Muslims or evidence of slave-era African origin.
+- **tt-natt-indenture-inventory** — [List of General Registers of Indian Indentured Labourers](https://www.natt.gov.tt/node/274) (catalogue; National Archives of Trinidad and Tobago; shelfmark pending). Volume/ship guide and PDF inventory, not complete original scans.
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
+- **caribbean-khan-far-from-mecca** — [Far from Mecca: Globalizing the Muslim Caribbean](https://lsa.umich.edu/english/people/faculty/faculty-publications/2020/far-from-mecca--globalizing-the-muslim-caribbean.html) (scholarly_lead; University of Michigan publication profile; shelfmark pending). Aliyah Khan study of Caribbean Islam, literature, archives and music; follow sources to original witnesses.
 
 
 ## Contributor deliverable

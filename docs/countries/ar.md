@@ -23,11 +23,17 @@ Archivo General de la Nación Argentina (not confirmed partners).
 | Access class | Count |
 |---|---:|
 | catalogue | 1 |
+| scholarly_lead | 1 |
 
 ### Source links
 
 An item marked digitized is indexed from the institution description, not necessarily fully reviewed. Collection records may encompass many unexamined objects.
 - **ar-uy-rio-plata** — [Viceroyalty of Río de la Plata documentary heritage](https://www.unesco.org/es/memory-world/lac/rio-de-la-plata-viceroyalty-documentary-heritage-xvii-xix-centuries) (catalogue; catalogued; UNESCO / Archivo General de la Nación Argentina; reference: pending). Colonial manuscripts; not specifically Muslim or confirmed online scans. Rights: Link only; check item-level rights and access before reuse.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
+
 
 ## Contributor deliverable
 

@@ -39,3 +39,10 @@ Updated 2026-12-18. These are scholarly and institutional leads inferred from au
 4. Respect refusal, anonymity or cultural restrictions. No mass outreach or automated emails are part of this directory.
 
 Machine-readable list: [research_directory.json](../data/research_directory.json).
+
+## Additional specialist leads
+
+| Scholar | Research profile | Relevant work | Potential review |
+|---|---|---|---|
+| [Karoline P. Cook](https://pure.royalholloway.ac.uk/en/persons/karoline-cook/) | Royal Holloway; Iberian Atlantic history and Morisco diaspora | Forbidden Passages | Spanish colonial court records, migration restrictions, coerced conversion and Morisco classifications |
+| [Aliyah Khan](https://lsa.umich.edu/studying-religion/people/faculty/aliyah-khan.html) | University of Michigan; Caribbean literature and Muslim diasporas | Far from Mecca: Globalizing the Muslim Caribbean | Afro- and Indo-Muslim Caribbean history, literary evidence, gender and cultural memory |

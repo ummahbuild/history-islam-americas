@@ -29,3 +29,5 @@
 - [Manuscript review prompt](prompts/manuscript-review.md)
 
 Use local grep or scripts/find_sources.py, then consult the original item URL. Cite archive + ID + page/folio + evidence status. Do not invent missing references.
+- [Iberian Atlantic](docs/IBERIAN_ATLANTIC.md) — Spanish colonial records and Morisco classifications.
+- [Atlantic register methodology](docs/ATLANTIC_REGISTER_METHOD.md) — compare register witnesses and distinct migration chronologies.

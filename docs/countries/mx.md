@@ -24,7 +24,8 @@ Archivo General de la Nación; Library of Congress; PARES (not confirmed partner
 |---|---:|
 | contextual_site | 1 |
 | digitized_collection | 1 |
-| digitized_item | 1 |
+| digitized_item | 2 |
+| scholarly_lead | 2 |
 
 ### Source links
 
@@ -32,6 +33,13 @@ An item marked digitized is indexed from the institution description, not necess
 - **mx-us-cabeza-vaca** — [Spanish Explorers in the Southern United States](https://www.loc.gov/item/07010607/) (digitized_item; seed; Library of Congress; reference: 07010607). Historical edition; Estevanico's religion not established by North African origins. Rights: Not independently cleared for reuse; link only and verify institution terms.
 - **mx-agn-rdd** — [Repositorio Documental Digital](https://repositorio.agn.gob.mx/) (digitized_collection; catalogued; Archivo General de la Nación; reference: pending). Search Spanish colonial records; no Muslim-specific items yet identified. Rights: Link only; check item-level rights and access before reuse.
 - **mx-agn-resistance** — [Resistance to slavery in New Spain source guide](https://www.gob.mx/agn/articulos/formas-de-resistencia-de-los-esclavos-durante-la-nueva-espana) (contextual_site; catalogued; Archivo General de la Nación; reference: pending). Archive context; locate underlying original records and distinguish historical religious designations. Rights: Link only; check item-level rights and access before reuse.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **mx-agi-enriquez-1568** — [Instructions to viceroy Martín Enríquez, 1568](https://pares.mcu.es/ParesBusquedas20/catalogo/description/12695753/imprimir) (digitized_item; Archivo General de Indias / PARES; MEXICO,1089,L.5,F.194V-209V). Chapter 34 mentions enforcement of the 1543 royal provision expelling Moriscos from the Indies. Locate and transcribe the exact chapter and surviving 1543 text; not evidence of a specific resident.
+- **americas-cook-forbidden-passages** — [Forbidden Passages: Muslims and Moriscos in Colonial Spanish America](https://www.pennpress.org/9780812248241/forbidden-passages/) (scholarly_lead; University of Pennsylvania Press; ISBN 9780812248241). Karoline Cook book based on judicial cases; follow footnotes to physical records; not direct primary evidence.
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
+
 
 ## Contributor deliverable
 

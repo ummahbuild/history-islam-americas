@@ -25,6 +25,7 @@ Library of Congress; Archivo Nacional de Panamá (not confirmed partners).
 | catalogue | 2 |
 | digitized_collection | 1 |
 | digitized_item | 3 |
+| scholarly_lead | 1 |
 
 ### Source links
 
@@ -35,6 +36,11 @@ An item marked digitized is indexed from the institution description, not necess
 - **pa-loc-sana-see-1876** — [Arabic manuscript by Sheikh Sana See](https://www.loc.gov/item/2018371876/) (digitized_item; seed; Library of Congress; reference: 2018371876). Maghribi script per catalogue, uncertain name reading. Rights: Not independently cleared for reuse; link only and verify institution terms.
 - **co-negros-y-esclavos** — [Negros y Esclavos Archives](https://www.unesco.org/en/memory-world/negros-y-esclavos-archives?hub=84793) (catalogue; seed; Archivo General de la Nación; UNESCO; reference: pending). Original archival series; public scan coverage unresolved. Rights: Not independently cleared for reuse; link only and verify institution terms.
 - **us-loc-omar-items** — [Omar ibn Said Collection item index](https://www.loc.gov/collections/omar-ibn-said-collection/about-this-collection/list-of-items-in-the-collection/) (catalogue; catalogued; Library of Congress; reference: pending). 42-item archive index, not all items authored by Omar. Rights: LOC states Omar ibn Said Collection public domain; credit African and Middle Eastern Division, Omar Ibn Said Collection; honor cultural context.
+
+### December 18 expansion: archival witnesses and research leads
+
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
+
 
 ## Contributor deliverable
 

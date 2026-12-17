@@ -38,3 +38,12 @@ Directory last updated 2026-12-18. Prioritize interoperability, attribution and 
 - Invite researchers and existing projects to suggest mutually beneficial standards and corrections; do not claim endorsement.
 
 Machine-readable list: [research_directory.json](../data/research_directory.json).
+
+## Additional archival gateways
+
+| Website | Scope | Responsible use |
+|---|---|---|
+| [PARES — Portal de Archivos Españoles](https://pares.mcu.es/) | Spanish Imperial archives, especially Archivo General de Indias | Use original record IDs and shelfmarks; distinguish index from digital images; verify rights and attribution. |
+| [Sierra Leone Public Archives](https://sierraleonepublicarchives.gov.sl/Public/about.php) | Local custodians and EAP digitization projects | Consult research-only BL copies and local archive access; confirm permissions. |
+| [National Archives of Trinidad and Tobago](https://www.natt.gov.tt/node/154) | Indenture, emancipation and national archives | Start with fonds and volume inventories; confirm access to original records. |
+| [National Archives of Guyana](https://nationalarchives.gov.gy/indian-immigration/) | Indian immigration registers and certificates | Request original record and registration number; do not infer religion. |

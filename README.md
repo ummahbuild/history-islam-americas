@@ -42,6 +42,11 @@ The project focuses on thirteen connected research tracks. Each track has specif
 
 The [primary-source gateway](docs/PRIMARY_SOURCES.md) provides identifiers, custodians and retrieval tasks; the [archive playbook](docs/ARCHIVE_PLAYBOOK.md) explains where to look for original objects by source type and how to make a responsible request.
 
+## Newly expanded research: Iberian Atlantic and post-emancipation
+
+- [Spanish colonial archives and the Morisco diaspora](docs/IBERIAN_ATLANTIC.md) — 1577 Hispaniola licence, Mexico 1568 royal instructions and Peru 1589 correspondence; distinct from African Muslim histories.
+- [Liberated African and indenture registers](docs/ATLANTIC_REGISTER_METHOD.md) — Sierra Leone, Trinidad, Guyana and Suriname; compare documentary records without inferring religion or ethnicity from names.
+
 ## Existing research and people
 
 Build on existing work, rather than duplicating it:

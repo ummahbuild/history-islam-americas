@@ -25,9 +25,9 @@ Library of Congress; Digital Library of Georgia; National Archives; Smithsonian;
 | catalogue | 15 |
 | contextual_site | 7 |
 | digitized_collection | 7 |
-| digitized_item | 23 |
+| digitized_item | 31 |
 | method_resource | 1 |
-| scholarly_lead | 1 |
+| scholarly_lead | 2 |
 
 ### Source links
 
@@ -89,6 +89,19 @@ An item marked digitized is indexed from the institution description, not necess
 - **us-nypl-moorish-digital** — [Moorish Science Temple of America digital collection](https://old-digitalcollections.nypl.org/collections/moorish-science-temple-of-america-collection?filters%5Bdivision%5D=Schomburg+Manuscripts%2C+Archives+and+Rare+Books+Division&filters%5Bgenre%5D%5B%5D=Minutes+%28Records%29&filters%5Btype%5D%5B%5D=text&keywords=) (digitized_collection; Schomburg Center, NYPL; reference: pending). Minutes and other twentieth-century archival records, check specific item dates/rights.
 - **us-asu-islamic-horizons** — [Islamic Horizons Magazine Archives](https://cme.asu.edu/Islamic-Horizons) (digitized_collection; Arizona State University CME; reference: pending). Contemporary magazine archive; source for institutional and social history, not eighteenth-century evidence.
 - **us-asu-oral-histories** — [CME oral history interviews](https://cme.asu.edu/oralhistory) (digitized_collection; Arizona State University CME; reference: pending). Consent-led contemporary oral history, including Black Muslim women; respect archive terms.
+
+
+### December 18 expansion: archival witnesses and research leads
+
+- **us-loc-dwight-preface** — [Theodore Dwight preface (printing proof), ca. 1860](https://www.loc.gov/item/2018662627/) (digitized_item; Library of Congress; 2018662627). Externally authored printed proof including Lamine Kebe subject metadata; not Kebe autobiography.
+- **us-loc-bird-1863** — [Isaac Bird to Theodore Dwight, April 8 1863](https://www.loc.gov/item/2018662605/) (digitized_item; Library of Congress; 2018662605). Original correspondence, with published Adam Rothman transcription; examine for historical interpretation of Omar and manuscript transmission.
+- **us-loc-bird-1862** — [Isaac Bird letter acknowledging Arabic manuscripts, 1862](https://www.loc.gov/item/2018662603/) (digitized_item; Library of Congress; 2018662603). Original correspondence concerning translation/comparison; item metadata in official LOC inventory.
+- **lr-loc-dukur-china** — [Arabic manuscript containing a description of China](https://www.loc.gov/item/2018371880/) (digitized_item; Library of Congress; 2018371880). LOC attributes authorship to Muhammad Dukur, notes written in Liberia and transmitted via Roberts; 20 images; no evidence of travel to China.
+- **lr-loc-origin-translation** — [Origin of man, Isaac Bird translation](https://www.loc.gov/item/2018662611/) (digitized_item; Library of Congress; 2018662611). English witness to Dukur text, 14 pages; historical translation separate from Arabic manuscript.
+- **lr-loc-dukur-extracts** — [Extracts from an Arabic manuscript of eighteen pages, 1865](https://www.loc.gov/item/2018662629/) (digitized_item; Library of Congress; 2018662629). Galley proof excerpts related to Dukur and China; colonial ethnonym and provenance require reconciliation, not proof of Fula identity.
+- **us-nmaahc-ali-letter** — [Muhammad Ali letter to Khalilah Camacho-Ali, ca. 1968](https://nmaahc.si.edu/object/nmaahc_2018.75ab) (digitized_item; Smithsonian NMAAHC; 2018.75ab). Personal religious testimony in a later historical period; distinguish author narrative from curator summary; inspect object terms.
+- **us-si-el-hadi-beads** — [Wooden prayer beads owned by Suliaman El-Hadi](https://collections.si.edu/search/record/ark%3A/65665/fd503fdb9061ee14be3b5b550b696273b84?q=%22Identity%22) (digitized_item; Smithsonian NMAAHC; 2014.40.4). Late 20th-century material culture and poet/musician religious life; not colonial artifact. Catalogue reports no known copyright restrictions, verify before reuse.
+- **americas-crescent-horizon** — [Crescent over Another Horizon: Islam in Latin America, the Caribbean and Latino USA](https://utpress.utexas.edu/9781477312186/) (scholarly_lead; University of Texas Press; ISBN 9781477312186). Edited essays bridge Moriscos, African slavery, later indenture and modern communities; chapter-specific evidence and source voices required.
 
 
 ## Contributor deliverable
