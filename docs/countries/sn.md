@@ -22,10 +22,10 @@ BU NEH Ajami; EAP; local custodians (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| catalogue | 5 |
+| catalogue | 7 |
 | contextual_site | 1 |
 | digitized_collection | 4 |
-| digitized_item | 8 |
+| digitized_item | 9 |
 
 ### Source links
 
@@ -48,6 +48,13 @@ An item marked digitized is indexed from the institution description, not necess
 - **sn-eap1042-mixed-ajami** — [EAP1042/21/12 Arabic and Ajami manuscript record](https://searcharchives.bl.uk/catalog/040-003460173) (catalogue; catalogued; British Library EAP; reference: EAP1042/21/12). Item lead for comparative script study; check exact title, languages, witness date and digital images. Rights: Link only; confirm archive terms before republication.
 - **sn-gm-bu-mandinka-index** — [Mandinka manuscripts, NEH Ajami](https://sites.bu.edu/nehajami/the-four-languages/mandinka/mandinka-manuscripts/) (digitized_collection; catalogued; Boston University; reference: pending). Comparative corpus for Mandinka language; ascertain individual provenance and permissions. Rights: Link only; confirm archive terms before republication.
 - **sn-bu-wolof-index** — [Wolof manuscripts, NEH Ajami](https://sites.bu.edu/nehajami/the-four-languages/wolof/wolof-manuscripts/) (digitized_collection; catalogued; Boston University; reference: pending). Comparative corpus, not proof of diaspora origin; examine individual sources. Rights: Link only; confirm archive terms before republication.
+
+### Additional source discoveries
+
+- **gm-royalsociety-diallo-letter** — [Ayuba Suleiman Ibrahima Diallo to Jacob Smith, 27 January 1736](https://makingscience.royalsociety.org/items/el_i2_22/letter-from-ayuba-suleiman-ibrahima-diallo-to-jacob-smith-dated-at-yanimerow-in-the-river-gambia) (catalogue; Royal Society Archives; reference: EL/I2/22). Archive describes English translation plus Arabic line and signature, post-return to Bundu; full image access not independently checked.
+- **us-yale-omar-letter** — [Omar ibn Said letter and diagram, ca. 1819](https://vrme.yale.edu/posts/2026-06-10-omar-ibn-said-letter-manuscript) (digitized_item; Yale Beinecke Library; reference: JWJ MSS 185). Yale exhibit reproduces image and call number, distinguishes visual observation from exhibit interpretation.
+- **us-yale-omar-portrait** — [Photographic portrait of Omar ibn Said (Uncle Moreau)](https://brbl-dl.library.yale.edu/vufind/Record/3519611) (catalogue; Yale Beinecke Library; reference: 3519611 (legacy record)). Legacy item URL cited by LOC related resources; link/current image access not independently confirmed.
+
 
 ## Contributor deliverable
 

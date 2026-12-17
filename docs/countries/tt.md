@@ -25,7 +25,8 @@ UK National Archives; National Archives of Trinidad and Tobago; dLOC; UNESCO (no
 | catalogue | 1 |
 | contextual_site | 2 |
 | digitized_collection | 1 |
-| scholarly_lead | 1 |
+| digitized_item | 2 |
+| scholarly_lead | 3 |
 
 ### Source links
 
@@ -35,6 +36,14 @@ An item marked digitized is indexed from the institution description, not necess
 - **caribbean-dloc-newspapers** — [Caribbean Newspaper Digital Collection](https://www.dloc.com/cndl) (digitized_collection; catalogued; Digital Library of the Caribbean; reference: pending). Search languages and historical island names; verify country/date holdings rather than assume exhaustive coverage. Rights: Link only; check item-level rights and access before reuse.
 - **tt-tna-register-1813** — [Trinidad register of personal slaves 1813](https://www.nationalarchives.gov.uk/professional-guidance-and-services/our-research-and-academic-collaboration/our-research-projects/research-projects/remembering-slavery-reflections-from-the-passage-project/) (contextual_site; catalogued; UK National Archives; reference: T 71/503). Archive article reproduces register image; no identified Muslim person from example; full volume access separate. Rights: Link only; check item-level rights and access before reuse.
 - **caribbean-tna-t71** — [T 71 slave registers and compensation claims](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/) (contextual_site; catalogued; UK National Archives; reference: T 71; AO 14; NDO 4). Registry and example; exact country coverage, folio and digitization require verification. Rights: Link only; check item-level rights and access before reuse.
+
+### Additional source discoveries
+
+- **tt-ie-tcd-ms2683** — [1817 Trinidad multilingual Arabic-script manuscript](https://periodicos.ufba.br/index.php/afroasia/article/download/21078/13670/71792#page=4) (scholarly_lead; Trinity College Dublin (reported); reference: TCD MS 2683). Dobronravin identifies reported shelfmark, Trinidad colophon and Hausa/Fula/Arabic/Mandinka/Creole candidate readings; scan/catalogue not directly located, compare Hiskett copy.
+- **br-tt-dobronravin-multilingual** — [Escritos multilíngues em caracteres árabes: novas fontes de Trinidad e Brasil](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Major philological guide for locating Caribbean and Brazilian originals; not the manuscript itself.
+- **tt-muslim-standard-1977** — [The Muslim Standard, issue 18 April 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No18_Apr_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.18 April 1977). Historical community periodical and retrospective account; periodical itself primary evidence for 1977, not contemporary evidence of slave era.
+- **tt-muslim-standard-1977-oct** — [The Muslim Standard, issue 24 October 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No24_Oct_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.24 October 1977). Community periodical, inspect specific page/date and copyrights.
+
 
 ## Contributor deliverable
 

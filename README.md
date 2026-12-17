@@ -8,6 +8,49 @@ Long before 20th-century Muslim movements and modern immigration, people forcibl
 
 Our starting cases include Omar ibn Said (North Carolina), Bilali Muhammad (Georgia), Sheikh Sana See (Panama), Muhammad Kabā Saghanughu and Abu Bakr al-Siddiq Watara (Jamaica), and the Malê community (Brazil). The African comparison corpus includes Arabic and Ajami collections from Guinea, Senegal, Mali and neighboring regions. See the [research plan](docs/RESEARCH_PLAN.md).
 
+## Major research questions
+
+The project focuses on thirteen connected research tracks. Each track has specific historical questions, evidence priorities, source leads and cautions in the [expanded research themes](docs/RESEARCH_THEMES.md).
+
+| Research track | What contributors investigate |
+|---|---|
+| Early colonial presence | Iberian and colonial records, documented African Muslim individuals, and the distinction between evidence and unsupported pre-Columbian claims. |
+| West African roots | Fuuta Jalon, Futa Toro, Bundu, Massina, Timbuktu, Senegal, Guinea, Mali and neighboring scholarly communities; Fula, Hausa, Mandinka and other identities without conflation. |
+| Forced migration and labor | Slave voyages, ports, plantation records, rice and indigo expertise, coerced labor and individual histories; distinguish documented people from statistical hypotheses. |
+| Literacy and manuscripts | Arabic, Ajami, multilingual documents, Qur'anic texts, legal scholarship, handwriting and competing translations. |
+| Faith and resistance | Prayer, fasting, religious learning, coercion, self-authored testimony, resistance and community life. |
+| Brazil | Malê communities, Bahia court records, Arabic booklets dispersed across Brazil, France and Portugal, and later Afro-Muslim networks. |
+| Caribbean and Central America | Jamaica, Trinidad, Panama, Haiti, Cuba, Guyana, Suriname and smaller islands; distinguish slave-era communities from later migration. |
+| Women and families | Women's agency, kinship, language, education and descendant-led oral history, including gaps in archives. |
+| Founding era and diplomacy | Enslaved Muslims, religious freedom debates, Jefferson's Qur'an and diplomatic records; confront the contradiction of slavery. |
+| Archaeology and material culture | Museum objects, portraits, landscapes, historical archaeology and collections, with ethical treatment of burial sites and community heritage. |
+| Later institutions | Emancipation, indenture, migration, Black Muslim movements, mosques, periodicals and institutional history. |
+| Cultural memory | Gullah Geechee and other diasporic traditions, literary and film representations such as *Daughters of the Dust*, distinguishing artistic interpretation from historical evidence. |
+| AI and archival methods | Reproducible multilingual discovery, permission-aware digitization, manuscript transcription, independent expert review and open metadata. |
+
+## Start with actual historical objects
+
+| Object or historical witness | Institution / reference | Availability |
+|---|---|---|
+| [Omar ibn Said autobiography, 1831](https://www.loc.gov/item/2018371864/) | Library of Congress, 2018371864 | Digitized item |
+| [Abd al-Rahman's Arabic writing, 1828](https://marble.nd.edu/item/34dff031-3999-4968-9bc2-91d9f2386043) | Notre Dame, MSN/EA 0200-08 | Digitized item |
+| [Ayuba Diallo letter, 1736](https://makingscience.royalsociety.org/items/el_i2_22/letter-from-ayuba-suleiman-ibrahima-diallo-to-jacob-smith-dated-at-yanimerow-in-the-river-gambia) | Royal Society, EL/I2/22 | Catalogue; image access pending |
+| [Bilali manuscript page](https://dlg.usg.edu/record/nge_ngen_bilali-mohammed-001) | Digital Library of Georgia | Photographed page, not full manuscript |
+| [Sana See Arabic manuscript](https://www.loc.gov/item/2018371874/) | Library of Congress, 2018371874 | Digitized item; two related records |
+| [Bahia Arabic booklet](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) | Le Havre, Ms 556 | Catalogue; published image lead |
+| [Trinidad Arabic-script manuscript study](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) | Trinity College Dublin MS 2683 (reported) | Scholarly lead; shelfmark and complete scans to confirm |
+
+The [primary-source gateway](docs/PRIMARY_SOURCES.md) provides identifiers, custodians and retrieval tasks; the [archive playbook](docs/ARCHIVE_PLAYBOOK.md) explains where to look for original objects by source type and how to make a responsible request.
+
+## Existing research and people
+
+Build on existing work, rather than duplicating it:
+
+- [Websites and digital projects](docs/WEBSITES.md): Islamic Antiquarian Society of the Americas, ASU's Global Muslim Diaspora Repository, America's Islamic Heritage Museum, Smithsonian, Harvard Pluralism Project, SlaveVoyages and West African manuscript collections.
+- [Expert directory](docs/EXPERTS.md): historians of Islam and enslavement, Afro-Brazilian studies, Arabic and Ajami scholars, West African manuscript specialists and founding-era scholars. These are research/consultation leads, not claimed collaborators.
+- [Machine-readable expert and website directory](data/research_directory.json): agents can search topics, public professional profiles and project scope without treating these as historical evidence.
+- [Country dossiers](docs/countries/README.md): research paths in the Americas, West Africa and references to overseas custodians.
+
 ## Start here
 
 - [Live contributor queue](docs/CONTRIBUTOR_QUEUE.md) — country and engineering tasks with GitHub issues.

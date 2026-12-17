@@ -23,8 +23,9 @@ Boston University; EAP; manuscript owners and local scholars (not confirmed part
 | Access class | Count |
 |---|---:|
 | catalogue | 3 |
+| contextual_site | 1 |
 | digitized_collection | 1 |
-| digitized_item | 21 |
+| digitized_item | 22 |
 | scholarly_lead | 1 |
 
 ### Source links
@@ -56,6 +57,12 @@ An item marked digitized is indexed from the institution description, not necess
 - **sn-bu-jokkere-endan-1** — [Enhancing Relationships 1 (Jokkere Enɗaŋ 1)](https://sites.bu.edu/nehajami/the-four-languages/fula/fula-manuscripts/jokkere-endan-1/) (digitized_item; catalogued; Boston University NEH Ajami; reference: 2144/18700). Dakar, Senegal; El Hadj Mouhamadou Sall (owner). Fula Ajami comparative manuscript; shared handles may represent multiple entries; dates and direct diaspora connection not established. Rights: Project page states CC BY-NC 4.0; attribute source/author, request permission beyond terms; link only.
 - **sn-bu-jokkere-endan-2** — [Enhancing Relationships 2 (Jokkere Enɗaŋ 2)](https://sites.bu.edu/nehajami/the-four-languages/fula/fula-manuscripts/jokkere-endan-2/) (digitized_item; catalogued; Boston University NEH Ajami; reference: 2144/18700). Dakar, Senegal; El Hadj Mouhamadou Sall (owner). Fula Ajami comparative manuscript; shared handles may represent multiple entries; dates and direct diaspora connection not established. Rights: Project page states CC BY-NC 4.0; attribute source/author, request permission beyond terms; link only.
 - **sn-bu-jokkere-endan-3** — [Enhancing Relationships 3 (Jokkere Enɗaŋ 3)](https://sites.bu.edu/nehajami/the-four-languages/fula/fula-manuscripts/jokkere-endan-3/) (digitized_item; catalogued; Boston University NEH Ajami; reference: 2144/18723). Dakar, Senegal; Mamadou Alpha Bah (author), Fatoumata Binta Bah (owner). Fula Ajami comparative manuscript; shared handles may represent multiple entries; dates and direct diaspora connection not established. Rights: Project page states CC BY-NC 4.0; attribute source/author, request permission beyond terms; link only.
+
+### Additional source discoveries
+
+- **us-nd-ibrahima-writing** — [Abd al-Rahman Ibrahima Arabic writing, 1828](https://marble.nd.edu/item/34dff031-3999-4968-9bc2-91d9f2386043) (digitized_item; Hesburgh Libraries Notre Dame; reference: MSN/EA 0200-08). Original catalogued as 1828 Arabic writing, downloadable image and IIIF manifest advertised; compare with printed facsimile, verify attribution.
+- **us-nhc-ibrahima-galaxy** — [Cyrus Griffin's Southern Galaxy interviews with Abd al-Rahman, 1828](https://nationalhumanitiescenter.org/pds/maai/freedom/text1/ibrahima.pdf) (contextual_site; National Humanities Center; reference: pending). Educational edition of historical newspaper excerpts, compare to original issues and editing.
+
 
 ## Contributor deliverable
 

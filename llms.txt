@@ -13,6 +13,11 @@
 - [Source schema](schemas/source.schema.json)
 - [Connection schema](schemas/connection.schema.json)
 ## Research
+- [Major research themes](docs/RESEARCH_THEMES.md): thirteen research tracks.
+- [Primary sources](docs/PRIMARY_SOURCES.md): manuscripts, objects and archival identifiers.
+- [Archive playbook](docs/ARCHIVE_PLAYBOOK.md): local-language discovery and retrieval.
+- [Existing websites](docs/WEBSITES.md) and [experts](docs/EXPERTS.md).
+- [Machine-readable research directory](data/research_directory.json): discovery leads, not evidence.
 - [Country dossier index](docs/countries/README.md): country-specific source references, terms and tasks.
 - [Countries](docs/COUNTRIES.md)
 - [Resources](docs/RESOURCES.md)

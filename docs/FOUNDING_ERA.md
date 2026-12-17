@@ -21,3 +21,8 @@ Jefferson himself enslaved people. The tension between professed religious liber
 - Document discrimination and contemporary relevance responsibly; the historical case does not require inflated claims or generalizations about any community.
 
 A useful public project makes both the evidence and its limitations discoverable.
+
+## Diplomatic document leads
+
+- [Moroccan emperor’s translated diplomatic letter](https://www.loc.gov/item/mtjbib002277/) and [1786 Morocco treaty edition](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf): evidence of early diplomatic relations, not a census of American Muslim residents.
+- [Treaty of Tripoli text](https://avalon.law.yale.edu/18th_century/bar1796t.asp): compare English ratification text and Arabic treaty witnesses before interpreting Article 11; do not universalize founders’ views.

@@ -22,10 +22,10 @@ Library of Congress; Digital Library of Georgia; National Archives; Smithsonian;
 
 | Access class | Count |
 |---|---:|
-| catalogue | 7 |
-| contextual_site | 4 |
-| digitized_collection | 4 |
-| digitized_item | 18 |
+| catalogue | 15 |
+| contextual_site | 7 |
+| digitized_collection | 7 |
+| digitized_item | 23 |
 | method_resource | 1 |
 | scholarly_lead | 1 |
 
@@ -67,6 +67,29 @@ An item marked digitized is indexed from the institution description, not necess
 - **ca-ns-book-negroes** — [Book of Negroes 1783](https://archives.novascotia.ca/africanns/book-of-negroes/) (digitized_collection; catalogued; Nova Scotia Archives; reference: pending). Original register images; Black Loyalist migration, not specifically Muslim; distinguish British and US versions. Rights: Link only; check item-level rights and access before reuse.
 - **gm-us-emory-bluett** — [Thomas Bluett, Some Memoirs of the Life of Job the Son of Solomon (1734)](https://digital.pitts.emory.edu/s/digital-collections/item/6134) (digitized_item; catalogued; Emory University Pitts Theology Library; reference: 6134). Contemporary externally authored account of Ayuba Diallo; distinguish his speech from Bluett's narration; verify exact edition and pages. Rights: Link only; confirm archive terms before republication.
 - **us-cu-nara-amistad** — [U.S. v. Cinque and the Africans, warrant for habeas corpus](https://www.archives.gov/boston/highlights/habeas-corpus-cinque) (digitized_item; catalogued; National Archives; reference: pending). Court record reproduced by agency. Context for forced Atlantic movements; do not infer religion of any individual. Rights: Link only; confirm archive terms before republication.
+
+### Additional source discoveries
+
+- **us-nd-ibrahima-writing** — [Abd al-Rahman Ibrahima Arabic writing, 1828](https://marble.nd.edu/item/34dff031-3999-4968-9bc2-91d9f2386043) (digitized_item; Hesburgh Libraries Notre Dame; reference: MSN/EA 0200-08). Original catalogued as 1828 Arabic writing, downloadable image and IIIF manifest advertised; compare with printed facsimile, verify attribution.
+- **gm-royalsociety-diallo-letter** — [Ayuba Suleiman Ibrahima Diallo to Jacob Smith, 27 January 1736](https://makingscience.royalsociety.org/items/el_i2_22/letter-from-ayuba-suleiman-ibrahima-diallo-to-jacob-smith-dated-at-yanimerow-in-the-river-gambia) (catalogue; Royal Society Archives; reference: EL/I2/22). Archive describes English translation plus Arabic line and signature, post-return to Bundu; full image access not independently checked.
+- **us-yale-omar-letter** — [Omar ibn Said letter and diagram, ca. 1819](https://vrme.yale.edu/posts/2026-06-10-omar-ibn-said-letter-manuscript) (digitized_item; Yale Beinecke Library; reference: JWJ MSS 185). Yale exhibit reproduces image and call number, distinguishes visual observation from exhibit interpretation.
+- **us-yale-omar-portrait** — [Photographic portrait of Omar ibn Said (Uncle Moreau)](https://brbl-dl.library.yale.edu/vufind/Record/3519611) (catalogue; Yale Beinecke Library; reference: 3519611 (legacy record)). Legacy item URL cited by LOC related resources; link/current image access not independently confirmed.
+- **us-davidson-omar-collection** — [Omar ibn Sayyid papers and associated Arabic Bible](https://findingaids.davidson.edu/repositories/3/resources/736) (catalogue; Davidson College Archives; reference: 736). Finding aid describes manuscripts associated with Arabic Bible; no assumption that possession proves conversion.
+- **us-davidson-omar-manuscripts** — [Omar ibn Sayyid manuscripts, 1871 and undated](https://findingaids.davidson.edu/repositories/3/archival_objects/27056) (catalogue; Davidson College Archives; reference: Box 9s, folder 11; archival object 27056). Includes scrap attributed to Omar and later letter; authorship and date need source examination.
+- **us-loc-cotheal-omar** — [Cotheal translation of Omar ibn Said narrative, 1848](https://www.loc.gov/item/2018662614/) (digitized_item; Library of Congress; reference: 2018662614). Historical interpretation, compare with Arabic autograph and Isaac Bird translation. LOC describes collection as public domain.
+- **us-nhc-ibrahima-galaxy** — [Cyrus Griffin's Southern Galaxy interviews with Abd al-Rahman, 1828](https://nationalhumanitiescenter.org/pds/maai/freedom/text1/ibrahima.pdf) (contextual_site; National Humanities Center; reference: pending). Educational edition of historical newspaper excerpts, compare to original issues and editing.
+- **us-ma-loc-morocco-letter** — [Emperor of Morocco to Charles III, letter announcing peace treaty, 1786](https://www.loc.gov/item/mtjbib002277/) (digitized_item; Library of Congress; reference: mtjbib002277). English translation of diplomatic letter, not the Arabic autograph; founding-state relations context.
+- **us-ma-loc-treaty** — [Peace and friendship treaty, US and Morocco 1786](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf) (contextual_site; Library of Congress; reference: 9 Bevans 1278). Historical treaty edition including certified English translation; distinguish opening ports/recognition/signatures and scan of original.
+- **us-ly-avalon-tripoli** — [Treaty of Peace and Friendship, Tripoli 1796](https://avalon.law.yale.edu/18th_century/bar1796t.asp) (contextual_site; Yale Avalon Project; reference: pending). English treaty text; Article 11 interpretation requires language-version comparison and ratification context.
+- **us-smithsonian-wd-mohammed-rug** — [Prayer rug owned by Imam W.D. Mohammed](https://collections.si.edu/search/record/ark%3A/65665/fd59290749c74af4446899c7f4c954fe0ba) (catalogue; Smithsonian NMAAHC; reference: ark:/65665/fd59290749c74af4446899c7f4c954fe0ba). 20th-century Muslim community object; link cultural legacy but not direct unbroken family transmission.
+- **us-nmaahc-malcolm-photo** — [Malcolm X addressing a Black Muslim rally in Chicago](https://nmaahc.si.edu/object/nmaahc_2012.107.27) (digitized_item; Smithsonian NMAAHC; reference: 2012.107.27). Primary visual evidence for later Black Muslim history; record date and photographer from object metadata.
+- **us-nypl-malcolm-papers** — [Malcolm X collection: papers](https://archives.nypl.org/scm/21896) (catalogue; Schomburg Center, NYPL; reference: 21896). Finding aid; direct historical letters, manuscripts and records subject to access and rights.
+- **us-nypl-malcolm-manuscripts** — [Malcolm X manuscripts](https://archives.nypl.org/scm/24688) (catalogue; Schomburg Center, NYPL; reference: Sc MG 951). Locate exact item records, permissions and historical context.
+- **us-nypl-moorish-science** — [Moorish Science research collection](https://archives.nypl.org/scm/184402) (catalogue; Schomburg Center, NYPL; reference: Sc MG 827). Study twentieth-century claims on heritage as historical evidence of movement beliefs, not proof of earlier individual ancestry.
+- **us-nypl-moorish-digital** — [Moorish Science Temple of America digital collection](https://old-digitalcollections.nypl.org/collections/moorish-science-temple-of-america-collection?filters%5Bdivision%5D=Schomburg+Manuscripts%2C+Archives+and+Rare+Books+Division&filters%5Bgenre%5D%5B%5D=Minutes+%28Records%29&filters%5Btype%5D%5B%5D=text&keywords=) (digitized_collection; Schomburg Center, NYPL; reference: pending). Minutes and other twentieth-century archival records, check specific item dates/rights.
+- **us-asu-islamic-horizons** — [Islamic Horizons Magazine Archives](https://cme.asu.edu/Islamic-Horizons) (digitized_collection; Arizona State University CME; reference: pending). Contemporary magazine archive; source for institutional and social history, not eighteenth-century evidence.
+- **us-asu-oral-histories** — [CME oral history interviews](https://cme.asu.edu/oralhistory) (digitized_collection; Arizona State University CME; reference: pending). Consent-led contemporary oral history, including Black Muslim women; respect archive terms.
+
 
 ## Contributor deliverable
 

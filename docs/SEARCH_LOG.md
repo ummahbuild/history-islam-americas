@@ -36,3 +36,13 @@ One log per bounded question. Save as Markdown under a descriptive path in a PR,
 - Next action and specialist review needed:
 
 Never interpret a negative search as proof that no historical record exists. Record catalogue outages, variants, missing register series and OCR limitations.
+
+## 2026-12-18: artifact and expertise expansion
+
+- Notre Dame Marble: searched Abd al-Rahman / Arabic writing / 1828; located MSN/EA 0200-08 and item-level digital access.
+- Royal Society catalogue: searched Ayuba / Job ben Solomon / Jacob Smith; located EL/I2/22. Complete scan access not independently established.
+- France BnF CCFr and Le Havre: searched Bahia / manuscrit arabe / Malês; found Ms 556 and exhibition reproduction. Full folios not established.
+- Portuguese and Brazilian literature: searched manuscritos árabes / revolta dos malês / acervo / Rufino; identified reported Porto Ms 1223 and IHGB Lata 987 pasta 5; verify directly with custodians.
+- Trinidad: searched Arabic manuscript / Fula / Hiskett / Dobronravin; located published discussion of MS 2683; original catalogue and full scan remain outstanding.
+- Existing websites and experts: searched institutional, project and scholars' publicly available profiles; recorded scope and specialties separately from primary-source data. No affiliations or partnerships confirmed.
+- None of the above documents was fully transcribed or independently reviewed; archive links and secondary reports are retrieval leads.

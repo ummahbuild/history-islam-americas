@@ -22,10 +22,11 @@ APEB; Biblioteca Nacional; UNIFESP; Slave Societies Digital Archive (not confirm
 
 | Access class | Count |
 |---|---:|
-| catalogue | 3 |
+| catalogue | 4 |
 | contextual_site | 1 |
 | digitized_collection | 4 |
-| scholarly_lead | 2 |
+| digitized_item | 1 |
+| scholarly_lead | 9 |
 
 ### Source links
 
@@ -40,6 +41,19 @@ An item marked digitized is indexed from the institution description, not necess
 - **br-apeb-atom-guide** — [APEB AtoM catalogue and collection access](https://www.ba.gov.br/fpc/arquivo-publico-acervo-atom) (catalogue; catalogued; Fundação Pedro Calmon; reference: pending). Navigate Tribunal de Justiça da Bahia > Insurreição de Escravos > Revolta dos Malês; exact item IDs pending. Rights: Link only; check item-level rights and access before reuse.
 - **br-apeb-rema-2025** — [REMA digital case files and Arabic records announcement](https://www.ba.gov.br/fpc/noticias/2025-01/50809/revolta-dos-males-arquivo-publico-do-estado-da-bahia-preserva-documentos-do) (catalogue; catalogued; Fundação Pedro Calmon; reference: Série REMA; maço 2846). Archive confirms six case files, Arabic records and scan availability; separate seized Arabic objects from Portuguese testimony. Rights: Link only; check item-level rights and access before reuse.
 - **americas-ssda** — [Slave Societies Digital Archive project](https://slavesocieties.org/history) (digitized_collection; catalogued; Vanderbilt University; reference: pending). Multi-country original ecclesiastical records; use archive search to identify volumes. Not a Muslim-specific collection. Rights: Link only; check item-level rights and access before reuse.
+
+### Additional source discoveries
+
+- **br-fr-havre-males-ms556** — [Bahia manuscript, Ms 556, Le Havre](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) (catalogue; Bibliothèque municipale Armand Salacrou / BnF CCFr; reference: Ms 556). 45-leaf prayer manuscript; historical catalogue provenance from Bahia; language and origin descriptions tentative. Full digital scan not checked.
+- **br-fr-havre-ms556-exhibit** — [Le Havre Ms 556 exhibition reproduction](https://bibliotheques.lehavre.fr/sites/default/files/livret_nutrisco.pdf#page=38) (digitized_item; Bibliothèques du Havre; reference: Ms 556; exhibition booklet pp.38–39). Published photograph of open manuscript, not full digitization; separate reproduction from physical item.
+- **br-pt-porto-ms1223** — [Livrinho em árabe, Porto](https://theijournal.ca/index.php/ijournal/article/download/39324/29953/104798#page=6) (scholarly_lead; Biblioteca Pública Municipal do Porto; reference: Ms 1223). Véras and Lefebvre give shelfmark and report digital access; legacy portal not confirmed; cite article witness as secondary.
+- **br-ihgb-bahia-booklet** — [Bahia booklet held by IHGB](https://theijournal.ca/index.php/ijournal/article/download/39324/29953/104798#page=7) (scholarly_lead; Instituto Histórico e Geográfico Brasileiro; reference: Coleção Instituto Histórico, lata 987, pasta 5). Article identifies collection and reference; locate custodian record and scan rights; coercive acquisition context.
+- **br-ihgb-porto-alegre-booklet** — [Porto Alegre Arabic booklet held by IHGB](https://periodicos.unifesp.br/index.php/exilium/article/download/20693/14069/89518#page=14) (scholarly_lead; Instituto Histórico e Geográfico Brasileiro; reference: Exact shelfmark pending). Mendes 2025 inventory describes reported 1855 donation and literary texts; confirm actual archival ID separately.
+- **br-rufino-sermon-lead** — [Rufino marriage sermon (1853)](https://periodicos.unifesp.br/index.php/exilium/article/download/20693/14069/89518#page=15) (scholarly_lead; Custodian to resolve via Reis, Gomes and Carvalho; reference: Exact shelfmark pending). Inventory reports published reproduction and translation after seizure in Recife. Original custodian/scan not established.
+- **br-nina-rodrigues-corpus** — [Nina Rodrigues manuscript reproductions and descriptions](https://periodicos.unifesp.br/index.php/exilium/article/download/20693/14069/89518#page=10) (scholarly_lead; Originals reported missing; historical printed publication; reference: Exact original shelfmarks unresolved). Inventory distinguishes lost/unlocated originals and printed images, some mismatched descriptions; locate historical edition.
+- **br-tt-dobronravin-multilingual** — [Escritos multilíngues em caracteres árabes: novas fontes de Trinidad e Brasil](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Major philological guide for locating Caribbean and Brazilian originals; not the manuscript itself.
+- **br-dobronravin-literary** — [Não só mandingas: Qaṣīdat al-Burda, poesia ascética and Maqāmāt](https://periodicos.ufba.br/index.php/afroasia/article/view/22476) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Literary provenance and textual comparison leads, not direct claim of same school.
+
 
 ## Contributor deliverable
 

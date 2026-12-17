@@ -22,13 +22,22 @@ Nova Scotia Archives; Library and Archives Canada (not confirmed partners).
 
 | Access class | Count |
 |---|---:|
-| digitized_collection | 2 |
+| contextual_site | 1 |
+| digitized_collection | 3 |
+| digitized_item | 1 |
 
 ### Source links
 
 An item marked digitized is indexed from the institution description, not necessarily fully reviewed. Collection records may encompass many unexamined objects.
 - **ca-ns-book-negroes** — [Book of Negroes 1783](https://archives.novascotia.ca/africanns/book-of-negroes/) (digitized_collection; catalogued; Nova Scotia Archives; reference: pending). Original register images; Black Loyalist migration, not specifically Muslim; distinguish British and US versions. Rights: Link only; check item-level rights and access before reuse.
 - **ca-ns-africanns** — [African Nova Scotians in the age of slavery and abolition](https://archives.novascotia.ca/africanns/) (digitized_collection; catalogued; Nova Scotia Archives; reference: pending). Digitized historical records; search for corroborated identity only. Rights: Link only; check item-level rights and access before reuse.
+
+### Additional source discoveries
+
+- **ca-ns-muslim-cemetery-photo** — [Historic Muslim cemetery photograph, Nova Scotia](https://archives.novascotia.ca/cemeteries/archives/?ID=36) (digitized_item; Nova Scotia Archives; reference: ID 36). Historic photo and note; avoid publicly disclosing sensitive location details or burial identities.
+- **ca-edmonton-al-rashid** — [Sketching History: Sacred Spaces, Al Rashid](https://www.edmonton.ca/city_government/edmonton_archives/sacred-spaces) (contextual_site; City of Edmonton Archives; reference: pending). 1938 mosque history; obtain archival photographs and building records separately.
+- **us-asu-islamic-horizons** — [Islamic Horizons Magazine Archives](https://cme.asu.edu/Islamic-Horizons) (digitized_collection; Arizona State University CME; reference: pending). Contemporary magazine archive; source for institutional and social history, not eighteenth-century evidence.
+
 
 ## Contributor deliverable
 

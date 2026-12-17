@@ -27,3 +27,11 @@
 - [BU Fula background](https://sites.bu.edu/nehajami/the-four-languages/fula/) — regional language and literacy nuance.
 
 These resources are leads and existing precedents. Do not assume APIs, model training, downloads or reuse are authorized. No external integrations have been implemented.
+
+## Expanded research gateways
+
+- [Research themes](RESEARCH_THEMES.md) — thirteen historical and infrastructure tracks.
+- [Primary sources](PRIMARY_SOURCES.md) — object-level retrieval and unresolved shelfmarks.
+- [Archive playbook](ARCHIVE_PLAYBOOK.md) — multilingual archive questions, object retrieval and ethical fieldwork.
+- [Websites](WEBSITES.md) and [experts](EXPERTS.md) — existing initiatives and knowledge holders.
+- [Research directory data](../data/research_directory.json) — structured discovery leads.

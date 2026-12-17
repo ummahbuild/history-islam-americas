@@ -1,0 +1,295 @@
+{
+  "as_of": "2026-12-18",
+  "disclaimer": "Discovery and expertise leads, not claimed collaborators or primary historical evidence.",
+  "websites": [
+    {
+      "name": "Islamic Antiquarian Society of the Americas",
+      "url": "https://islamicasa.org/",
+      "scope": "Western Hemisphere; manuscript, print, archival history",
+      "use": "Independent project; browse journal, articles and archive categories. Very closely aligned; investigate collaboration and link interoperability rather than reproduce its materials.",
+      "type": "public_history"
+    },
+    {
+      "name": "America’s Islamic Heritage Museum / Collections & Stories of American Muslims",
+      "url": "https://muslimsinamerica.org/",
+      "scope": "US Muslim communities; exhibitions, archive and education",
+      "use": "Community museum; seek item records and permissions; corroborate broad historical claims separately.",
+      "type": "public_history"
+    },
+    {
+      "name": "Center of Muslim Experience, Arizona State University — Global Muslim Digital Repository",
+      "url": "https://cme.asu.edu/GMDR",
+      "scope": "US and global oral histories, documents, photographs and magazines",
+      "use": "Under development; existing collections and interviews; explore data interoperability and oral history ethics.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "Harvard Pluralism Project — Early American Mosques",
+      "url": "https://pluralism.org/early-american-mosques",
+      "scope": "Immigration and early twentieth-century mosque history",
+      "use": "Secondary educational entry; follow underlying architectural, municipal and community records.",
+      "type": "public_history"
+    },
+    {
+      "name": "Harvard Religion and Public Life — African American Muslims",
+      "url": "https://rpl.hds.harvard.edu/religion-context/case-studies/minority-america/african-american-muslims",
+      "scope": "African American Muslim history and context",
+      "use": "Educational resource; use references to primary sources and scholarship.",
+      "type": "public_history"
+    },
+    {
+      "name": "Smithsonian NMAAHC — African Muslims in Early America",
+      "url": "https://nmaahc.si.edu/explore/stories/african-muslims-early-america",
+      "scope": "Enslaved Muslims and material heritage",
+      "use": "Museum interpretive guide; inspect linked object records, not narrative as original testimony.",
+      "type": "public_history"
+    },
+    {
+      "name": "Georgetown University Library — Islam in America",
+      "url": "https://guides.library.georgetown.edu/America-250/Islam",
+      "scope": "American religious history and bibliography",
+      "use": "Library guide for scholarship and collections; consult source-specific records.",
+      "type": "research_guide"
+    },
+    {
+      "name": "PBS — American Muslims: A History Revealed",
+      "url": "https://www.pbs.org/show/american-muslims-a-history-revealed/",
+      "scope": "Documentary and early American Muslim cases",
+      "use": "Modern representation; use credits and source leads for original evidence. Not historical footage of slave era.",
+      "type": "media"
+    },
+    {
+      "name": "American Muslims: A History Revealed project",
+      "url": "https://www.americanmuslimsfilm.com/the-project",
+      "scope": "Six-part documentary project",
+      "use": "Production website; inspiration for archive-based storytelling, not a primary manuscript archive.",
+      "type": "media"
+    },
+    {
+      "name": "USMuslim.org",
+      "url": "https://usmuslim.org/",
+      "scope": "Independent American Muslim history and timelines",
+      "use": "Discovery lead only; site has claims and methods pages; assess authorship and verify citations individually.",
+      "type": "public_history"
+    },
+    {
+      "name": "Caribbean Muslims",
+      "url": "https://www.caribbeanmuslims.com/",
+      "scope": "Caribbean community history and periodicals",
+      "use": "Community website; digitized historical Muslim Standard issues; separate retrospective history from original observations.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "LOC — Omar ibn Said related resources",
+      "url": "https://www.loc.gov/collections/omar-ibn-said-collection/about-this-collection/related-resources/",
+      "scope": "Omar’s writings and distributed archival witnesses",
+      "use": "Library curated links, including Yale records; legacy URLs may need resolution.",
+      "type": "research_guide"
+    },
+    {
+      "name": "Slavery & Remembrance",
+      "url": "https://www.slaveryandremembrance.org/people/person/?id=PP036",
+      "scope": "Global slavery public history; Salih Bilali",
+      "use": "Origin and Bahamas leads; biography is not autograph. Trace primary footnotes.",
+      "type": "public_history"
+    },
+    {
+      "name": "Slave Societies Digital Archive",
+      "url": "https://slavesocieties.org/",
+      "scope": "Brazil, Cuba, Colombia and other sites",
+      "use": "Historical parish and secular records; no religion inferred from colonial labels.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "Digital Library of Caribbean — newspapers",
+      "url": "https://www.dloc.com/cndl",
+      "scope": "Caribbean historic newspapers",
+      "use": "Search archival issues, verify date/page and language; not necessarily Muslim-specific.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "Harriet Tubman Institute Virtual Museum",
+      "url": "https://www.yorku.ca/research/tubman/virtual-museum/",
+      "scope": "Transatlantic slavery and African diaspora",
+      "use": "Research institution and educational resource; inspect each item's custodian and rights.",
+      "type": "public_history"
+    },
+    {
+      "name": "UCLA African Diaspora Archaeology Lab",
+      "url": "https://adal.ioa.ucla.edu/",
+      "scope": "Published maritime and terrestrial archaeology",
+      "use": "Model for community-led archaeology and interpretation, not an excavation instruction.",
+      "type": "research_group"
+    },
+    {
+      "name": "Gullah Geechee Cultural Heritage Corridor",
+      "url": "https://www.nps.gov/places/gullah-geechee-cultural-heritage-corridor.htm",
+      "scope": "Gullah Geechee history, culture, land and heritage",
+      "use": "Consult published records and descendant communities. No assumption all cultural traits originated in Islam.",
+      "type": "public_history"
+    },
+    {
+      "name": "Boston University NEH Ajami",
+      "url": "https://sites.bu.edu/nehajami/",
+      "scope": "Fula, Mandinka, Hausa and Wolof comparative manuscripts",
+      "use": "Project scans and translations; item terms often CC BY-NC; do not automatically train models.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "British Library Endangered Archives Programme",
+      "url": "https://eap.bl.uk/",
+      "scope": "Community manuscript collections across Africa and the Americas",
+      "use": "Archive metadata, preservation reports, item images if published. Work with local custodians.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "HMML Mali",
+      "url": "https://hmml.org/about/global-operations/mali/",
+      "scope": "Djenné and Timbuktu family libraries",
+      "use": "Find individual shelfmarks, provenance, access permissions and date of witness.",
+      "type": "digital_archive"
+    },
+    {
+      "name": "Kairawan — Global Arabic & Islamic Manuscript Index",
+      "url": "https://kairawan.org/",
+      "scope": "Arabic and Islamic manuscript discovery and transcription tooling",
+      "use": "Discovery lead; verify coverage, provenance, accuracy and terms. Do not send restricted scans.",
+      "type": "method_resource"
+    },
+    {
+      "name": "Oxford Research Encyclopedia — Islam in the Caribbean",
+      "url": "https://doi.org/10.1093/acrefore/9780199340378.013.1051",
+      "scope": "Caribbean history and later Islamic community diversity",
+      "use": "Ken Chitwood scholarship; check bibliography and exact primary sources.",
+      "type": "scholarly_lead"
+    },
+    {
+      "name": "Oxford Research Encyclopedia — Muslims in America",
+      "url": "https://doi.org/10.1093/acrefore/9780199329175.013.454",
+      "scope": "Colonial period through modern US history",
+      "use": "Kambiz GhaneaBassiri overview; not primary material.",
+      "type": "scholarly_lead"
+    }
+  ],
+  "experts": [
+    {
+      "name": "Sylviane A. Diouf",
+      "research_context": "Historian and author, African diaspora and enslaved African Muslims",
+      "profile_url": "https://www.sylvianediouf.com/",
+      "relevant_work": "Servants of Allah; maroon communities and African diaspora history",
+      "potential_review_area": "Comparative evidence and historical claims review"
+    },
+    {
+      "name": "Michael A. Gomez",
+      "research_context": "NYU; Africa and diaspora history",
+      "profile_url": "https://csaad.nyu.edu/people/michael-a-gomez-2/",
+      "relevant_work": "Black Crescent; Bundu; early American South",
+      "potential_review_area": "Transatlantic chronology, Fula and broader West African origins"
+    },
+    {
+      "name": "Mbaye Lo",
+      "research_context": "Duke University; West African Arabic literary traditions",
+      "profile_url": "https://scholars.duke.edu/person/mbaye.lo/",
+      "relevant_work": "I Cannot Write My Life (co-authored with Carl W. Ernst)",
+      "potential_review_area": "Omar ibn Said manuscript reading and Arabic literary context"
+    },
+    {
+      "name": "Carl W. Ernst",
+      "research_context": "UNC-associated Islamic studies scholar",
+      "profile_url": "https://carlwernst.web.unc.edu/wp-content/uploads/sites/17548/2025/03/Ernst-cv-2025.pdf",
+      "relevant_work": "Omar ibn Said studies, Sufi literature, I Cannot Write My Life",
+      "potential_review_area": "Textual variants and interpretation"
+    },
+    {
+      "name": "Fallou Ngom",
+      "research_context": "Boston University; Ajami project leadership",
+      "profile_url": "https://sites.bu.edu/nehajami/profiles/fallou-ngom/",
+      "relevant_work": "African Ajami literatures, preservation and script literacy",
+      "potential_review_area": "Arabic-script language identification, rights-aware corpus design"
+    },
+    {
+      "name": "Mouhamadou Lamine Diallo",
+      "research_context": "Boston University; Fula/Pular and Wolof specialist",
+      "profile_url": "https://sites.bu.edu/nehajami/profiles/mouhamadou-lamine-diallo/",
+      "relevant_work": "Fuuta Jalon Pular manuscripts, language teaching",
+      "potential_review_area": "Fula transcription and dialect differentiation"
+    },
+    {
+      "name": "Daivi Rodima-Taylor",
+      "research_context": "Boston University; Ajami and diaspora research",
+      "profile_url": "https://www.bu.edu/anthrop/profile/daivi-rodima-taylor/",
+      "relevant_work": "Participatory archiving, Ajami project management",
+      "potential_review_area": "Community collaboration and metadata methodology"
+    },
+    {
+      "name": "David Robinson",
+      "research_context": "West African history; BU project profile",
+      "profile_url": "https://sites.bu.edu/nehajami/profiles/david-robinson/",
+      "relevant_work": "Futa Toro, Umar Taal, Senegal/Mauritania Muslim societies",
+      "potential_review_area": "Comparative regional chronology; bibliographic guidance"
+    },
+    {
+      "name": "Paul E. Lovejoy",
+      "research_context": "York University Harriet Tubman Institute; African diaspora history",
+      "profile_url": "https://www.yorku.ca/research/tubman/profile/paul-e-lovejoy/",
+      "relevant_work": "Islam, slavery, Muhammad Kabā manuscript study",
+      "potential_review_area": "Atlantic and Caribbean historical evidence"
+    },
+    {
+      "name": "Yacine Daddi Addoun",
+      "research_context": "Arabic-script manuscript scholar; historic KU event profile",
+      "profile_url": "https://spencerart.ku.edu/exhibitions-and-events/events/event/6578",
+      "relevant_work": "Kabā manuscript co-study; African palaeography",
+      "potential_review_area": "Jamaican manuscript witnesses, Arabic script identification"
+    },
+    {
+      "name": "João José Reis",
+      "research_context": "Historian, Bahia; publisher profile",
+      "profile_url": "https://press.jhu.edu/books/authors/joao-jose-reis",
+      "relevant_work": "Slave Rebellion in Brazil; Malê history",
+      "potential_review_area": "Brazilian archival source criticism"
+    },
+    {
+      "name": "Fernanda Pereira Mendes",
+      "research_context": "Scholar of Afro-Islamic manuscripts; 2025 inventory author",
+      "profile_url": "https://periodicos.unifesp.br/index.php/exilium/article/view/20693",
+      "relevant_work": "Brief inventory of Arabic-script manuscripts in nineteenth-century Brazil",
+      "potential_review_area": "Item-level Brazilian manuscripts and custody research"
+    },
+    {
+      "name": "Nikolay Dobronravin",
+      "research_context": "Philological scholarship (publication record; current affiliation not verified)",
+      "profile_url": "https://periodicos.ufba.br/index.php/afroasia/article/view/21078",
+      "relevant_work": "Multilingual Arabic-script manuscripts from Trinidad and Brazil",
+      "potential_review_area": "Historical Hausa, Fula, Creole/Arabic textual comparison"
+    },
+    {
+      "name": "Denise A. Spellberg",
+      "research_context": "University of Texas at Austin; history and Islamic studies",
+      "profile_url": "https://utw10366.utweb.utexas.edu/denise_spellberg",
+      "relevant_work": "Thomas Jefferson’s Qur’an: Islam and the Founders",
+      "potential_review_area": "Founding-era legal texts, religious liberty and limits"
+    },
+    {
+      "name": "Richard Brent Turner",
+      "research_context": "University of Iowa; African American religious history",
+      "profile_url": "https://americanstudies.uiowa.edu/people/richard-turner",
+      "relevant_work": "Islam in African-American Experience; religion and music",
+      "potential_review_area": "Twentieth-century Black Muslim histories; cultural continuity cautions"
+    },
+    {
+      "name": "Kambiz GhaneaBassiri",
+      "research_context": "US Islamic history scholar; Oxford encyclopedia article",
+      "profile_url": "https://doi.org/10.1093/acrefore/9780199329175.013.454",
+      "relevant_work": "Muslims in America from the European Colonial Period to the Present",
+      "potential_review_area": "Chronological framing, later institutional history"
+    },
+    {
+      "name": "Ken Chitwood",
+      "research_context": "Scholar of Islam in Latin America and the Caribbean",
+      "profile_url": "https://www.kenchitwood.com/academic-work",
+      "relevant_work": "Islam in the Caribbean; Latin American Muslim communities",
+      "potential_review_area": "Regional scope and distinctions between historical and contemporary communities"
+    }
+  ]
+}

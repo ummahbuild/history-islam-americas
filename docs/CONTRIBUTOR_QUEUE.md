@@ -51,3 +51,9 @@ Updated 2026-12-18. These are live issues, not completed research. Pick one boun
 - Implement identity/witness separation before building entity links across sources.
 - Use country coverage reporting to surface gaps rather than portray archive references as confirmed Muslim artifacts.
 - Evidence review and human specialist approval should precede any public historical claims.
+
+## Focused archival and collaboration follow-ups
+
+- [#38 Displaced Bahia manuscripts: Brazil, France and Portugal](https://github.com/ummahbuild/history-islam-americas/issues/38)
+- [#39 Trinidad MS 2683: verify catalogue and retrieve manuscript images](https://github.com/ummahbuild/history-islam-americas/issues/39)
+- [#40 Specialist expertise and existing digital heritage initiatives](https://github.com/ummahbuild/history-islam-americas/issues/40)

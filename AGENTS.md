@@ -16,6 +16,8 @@ Read README.md, docs/EVIDENCE_AND_RIGHTS.md and docs/DATA_MODEL.md first. Use da
 Return: research question; country/period; source IDs and URLs; item/folio locators; what evidence supports; limitations; counterevidence; access and rights; next archival requests. Use "not found" vs "not present" correctly. If access fails, mark as lead/collection and stop, do not manufacture an artifact.
 
 ## Useful entry points
+- docs/RESEARCH_THEMES.md, docs/PRIMARY_SOURCES.md and docs/ARCHIVE_PLAYBOOK.md: choose bounded research questions, original holdings and discovery methods.
+- docs/WEBSITES.md, docs/EXPERTS.md and data/research_directory.json: existing efforts and specialist leads; never imply affiliation, endorsement or verification.
 - data/sources.jsonl and data/connections.jsonl
 - docs/RESOURCES.md, docs/COUNTRIES.md, docs/METHODOLOGY.md
 - prompts/archival-research.md, prompts/manuscript-review.md

@@ -22,6 +22,7 @@ Emory Pitts; LOC; National Portrait Gallery UK; Gambian heritage custodians (not
 
 | Access class | Count |
 |---|---:|
+| catalogue | 1 |
 | contextual_site | 1 |
 | digitized_collection | 1 |
 | digitized_item | 3 |
@@ -34,6 +35,11 @@ An item marked digitized is indexed from the institution description, not necess
 - **gm-kunta-kinteh** — [Kunta Kinteh Island and related sites](https://whc.unesco.org/en/list/761) (contextual_site; seed; UNESCO; reference: 761). Context only. Rights: Not independently cleared for reuse; link only and verify institution terms.
 - **gm-us-emory-bluett** — [Thomas Bluett, Some Memoirs of the Life of Job the Son of Solomon (1734)](https://digital.pitts.emory.edu/s/digital-collections/item/6134) (digitized_item; catalogued; Emory University Pitts Theology Library; reference: 6134). Contemporary externally authored account of Ayuba Diallo; distinguish his speech from Bluett's narration; verify exact edition and pages. Rights: Link only; confirm archive terms before republication.
 - **sn-gm-bu-mandinka-index** — [Mandinka manuscripts, NEH Ajami](https://sites.bu.edu/nehajami/the-four-languages/mandinka/mandinka-manuscripts/) (digitized_collection; catalogued; Boston University; reference: pending). Comparative corpus for Mandinka language; ascertain individual provenance and permissions. Rights: Link only; confirm archive terms before republication.
+
+### Additional source discoveries
+
+- **gm-royalsociety-diallo-letter** — [Ayuba Suleiman Ibrahima Diallo to Jacob Smith, 27 January 1736](https://makingscience.royalsociety.org/items/el_i2_22/letter-from-ayuba-suleiman-ibrahima-diallo-to-jacob-smith-dated-at-yanimerow-in-the-river-gambia) (catalogue; Royal Society Archives; reference: EL/I2/22). Archive describes English translation plus Arabic line and signature, post-return to Bundu; full image access not independently checked.
+
 
 ## Contributor deliverable
 
