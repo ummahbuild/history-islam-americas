@@ -1,0 +1,2 @@
+# Manuscript review task
+Work on a permitted scan with a known source ID and page/canvas. Record the model name/version/date and input permission. Identify script and possible language separately, segment lines, provide diplomatic transcription with [illegible] or alternatives, then normalized reading and literal translation. Keep quotation candidates separate from actual visible text. Compare independent specialist HTR and existing expert readings. Describe uncertainty and conflicts; do not invent omissions, authors or dates. Require qualified review before publishing.

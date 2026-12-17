@@ -1,0 +1,23 @@
+# History of Islam in the Americas
+> Evidence-first open archival research. No original scans hosted. Seed records are not reviewed findings.
+
+## Required rules
+- [AGENTS.md](AGENTS.md): agent workflow and response contract.
+- [Evidence & rights](docs/EVIDENCE_AND_RIGHTS.md): permissions, consent, uncertainty.
+- [Data model](docs/DATA_MODEL.md): stable IDs, status semantics.
+## Data
+- [Source registry](data/sources.jsonl): JSONL, primary catalogue links and separate leads.
+- [Connections](data/connections.jsonl): qualified regional links, not voyage routes.
+- [Claims](data/claims.jsonl): empty until source examination.
+- [Source schema](schemas/source.schema.json)
+- [Connection schema](schemas/connection.schema.json)
+## Research
+- [Countries](docs/COUNTRIES.md)
+- [Resources](docs/RESOURCES.md)
+- [Methodology](docs/METHODOLOGY.md)
+- [Founding-era evidence](docs/FOUNDING_ERA.md)
+- [Research plan](docs/RESEARCH_PLAN.md)
+- [Archival agent prompt](prompts/archival-research.md)
+- [Manuscript review prompt](prompts/manuscript-review.md)
+
+Use local grep or scripts/find_sources.py, then consult the original item URL. Cite archive + ID + page/folio + evidence status. Do not invent missing references.

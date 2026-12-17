@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "kind",
+    "country_codes",
+    "institution",
+    "archival_id",
+    "url",
+    "access_status",
+    "rights_note",
+    "evidence_note",
+    "review_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country_codes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "institution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "archival_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "access_status": {
+      "enum": [
+        "digitized_item",
+        "digitized_collection",
+        "catalogue",
+        "scholarly_lead",
+        "contextual_site",
+        "method_resource"
+      ]
+    },
+    "rights_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_status": {
+      "enum": [
+        "seed",
+        "catalogued",
+        "examined"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

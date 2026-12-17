@@ -1,0 +1,24 @@
+name: Source discovery
+description: Propose a primary source or archival lead
+title: "[Source] "
+body:
+  - type: input
+    id: region
+    attributes:
+      label: Country / period
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Institution, link, accession and access status
+      description: Provide the original catalogue record where possible; do not invent missing information.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, rights, limitations and next step
+      description: Do not include private data, restricted scans or vulnerable site coordinates.
+    validations:
+      required: true

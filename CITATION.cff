@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the original archive and item or folio first; cite this research registry for its organization."
+title: "History of Islam in the Americas"
+type: software
+authors:
+  - name: "ummah.build"
+repository-code: "https://github.com/ummahbuild/history-islam-americas"
+license: MIT

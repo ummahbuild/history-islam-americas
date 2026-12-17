@@ -18,6 +18,7 @@ Our starting cases include Omar ibn Said (North Carolina), Bilali Muhammad (Geor
 - [Source and tool directory](docs/RESOURCES.md) — archives, digital humanities projects and technical standards.
 - [Evidence, ethics and rights](docs/EVIDENCE_AND_RIGHTS.md) — mandatory research and publishing rules.
 - [Data model](docs/DATA_MODEL.md) — stable IDs, source states, claim and connection schemas.
+- [Founding-era evidence and accountability](docs/FOUNDING_ERA.md) — documented religious liberty and its contradictions.
 - [Research backlog](ROADMAP.md) — proposed milestones and volunteer tasks.
 
 ## Proposed products

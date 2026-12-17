@@ -1,0 +1,17 @@
+name: Correction or historical review
+description: Report disputed evidence, attribution or error
+title: "[Review] "
+body:
+  - type: textarea
+    id: record
+    attributes:
+      label: Source or claim ID and proposed correction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting and conflicting evidence
+      description: Link item and page or folio; explain uncertainty.
+    validations:
+      required: true
