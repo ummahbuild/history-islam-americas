@@ -1,6 +1,6 @@
 # Brazil (BR)
 
-Updated 2026-12-18. This is a research dossier, not a verified narrative.
+Updated 2026-12-20. This is a research dossier, not a verified narrative.
 
 ## Research question
 
@@ -44,7 +44,7 @@ An item marked digitized is indexed from the institution description, not necess
 
 ### Additional source discoveries
 
-- **br-fr-havre-males-ms556** — [Bahia manuscript, Ms 556, Le Havre](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) (catalogue; Bibliothèque municipale Armand Salacrou / BnF CCFr; reference: Ms 556). 45-leaf prayer manuscript; historical catalogue provenance from Bahia; language and origin descriptions tentative. Full digital scan not checked.
+- **br-fr-havre-males-ms556** — [Bahia manuscript, Ms 556, Le Havre](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) (catalogue; Bibliothèque municipale Armand Salacrou / BnF CCFr; reference: Ms 556). 45-leaf prayer manuscript; historical catalogue provenance from Bahia; language and origin descriptions tentative. CCFr confirms full digitization and links the [Gallica scan](https://gallica.bnf.fr/ark:/12148/btv1b10480458d). The [Le Havre viewer](https://nutrisco-patrimoine.lehavre.fr/ark:/12148/btv1b10480458d) and [IIIF manifest](https://nutrisco-patrimoine.lehavre.fr/iiif/ark:/12148/btv1b10480458d/manifest.json) resolve for this same object. The manifest enumerates 127 views, including covers and unnumbered views, not 127 physical leaves. Individual folios and image reuse rights have not been reviewed. This is not evidence of anyone's return migration.
 - **br-fr-havre-ms556-exhibit** — [Le Havre Ms 556 exhibition reproduction](https://bibliotheques.lehavre.fr/sites/default/files/livret_nutrisco.pdf#page=38) (digitized_item; Bibliothèques du Havre; reference: Ms 556; exhibition booklet pp.38–39). Published photograph of open manuscript, not full digitization; separate reproduction from physical item.
 - **br-pt-porto-ms1223** — [Livrinho em árabe, Porto](https://theijournal.ca/index.php/ijournal/article/download/39324/29953/104798#page=6) (scholarly_lead; Biblioteca Pública Municipal do Porto; reference: Ms 1223). Véras and Lefebvre give shelfmark and report digital access; legacy portal not confirmed; cite article witness as secondary.
 - **br-ihgb-bahia-booklet** — [Bahia booklet held by IHGB](https://theijournal.ca/index.php/ijournal/article/download/39324/29953/104798#page=7) (scholarly_lead; Instituto Histórico e Geográfico Brasileiro; reference: Coleção Instituto Histórico, lata 987, pasta 5). Article identifies collection and reference; locate custodian record and scan rights; coercive acquisition context.

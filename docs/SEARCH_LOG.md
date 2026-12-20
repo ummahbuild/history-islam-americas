@@ -1,5 +1,10 @@
 # Archival search and discovery log
 
+## 2026-12-20: Bahia and Trinidad manuscript access
+
+- **Bahia, 1835 catalogue context:** searched `"btv1b10480458d" Gallica Le Havre Ms 556` and followed the [CCFr item](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107). Gallica direct access was unsuccessful from the checking environment; the same ARK resolved on [Nutrisco](https://nutrisco-patrimoine.lehavre.fr/ark:/12148/btv1b10480458d), Le Havre’s heritage portal. Its [IIIF Presentation 2 manifest](https://nutrisco-patrimoine.lehavre.fr/iiif/ark:/12148/btv1b10480458d/manifest.json) returned 127 distinct canvases, from front board to rear board. Manifest labels were inspected; images were not copied or read. The catalogue records 45 physical leaves; the two counts are not interchangeable. The manifest links general terms, not independent clearance for redistribution or training. Next: map individual folios and confirm applicable item terms before image reuse.
+- **Trinidad, 1817:** searched `site:sources.nli.ie "Philip Finlay" 1817 Trinity manuscript` and `"MS_UR_082599" "Finlay" "2683" site:sources.nli.ie`. Ireland’s national union-catalogue index supplied [MS_UR_082599](https://sources.nli.ie/Record/MS_UR_082599) and Trinity MS 2683. Direct source rendering was unsuccessful; no custodian item page or public manifest established. Dobronravin’s reported Hiskett photocopy remains a witness, not a separate original. Next: confirm extent and existing scan availability through Trinity, then review language readings against folios with Hausa Ajami and Eastern Fulfulde specialists. No permissions, outreach or scan orders.
+
 ## 2026-12-18 expansion
 
 Discovery through institution catalogue pages, project indices and public search results. These records are catalogued, not independently examined full images. Source records are pointers only, with rights noted separately. This pass did not access private repositories, download scans, or transcribe documents.
