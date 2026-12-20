@@ -1,6 +1,6 @@
 # Trinidad and Tobago (TT)
 
-Updated 2026-12-18. This is a research dossier, not a verified narrative.
+Updated 2026-12-20. This is a research dossier, not a verified narrative.
 
 ## Research question
 
@@ -22,11 +22,11 @@ UK National Archives; National Archives of Trinidad and Tobago; dLOC; UNESCO (no
 
 | Access class | Count |
 |---|---:|
-| catalogue | 3 |
+| catalogue | 4 |
 | contextual_site | 2 |
 | digitized_collection | 1 |
 | digitized_item | 2 |
-| scholarly_lead | 5 |
+| scholarly_lead | 4 |
 
 ### Source links
 
@@ -39,7 +39,7 @@ An item marked digitized is indexed from the institution description, not necess
 
 ### Additional source discoveries
 
-- **tt-ie-tcd-ms2683** — [1817 Trinidad multilingual Arabic-script manuscript](https://periodicos.ufba.br/index.php/afroasia/article/download/21078/13670/71792#page=4) (scholarly_lead; Trinity College Dublin (reported); reference: TCD MS 2683). Dobronravin identifies reported shelfmark, Trinidad colophon and Hausa/Fula/Arabic/Mandinka/Creole candidate readings; scan/catalogue not directly located, compare Hiskett copy.
+- **tt-ie-tcd-ms2683** — [1817 manuscript in Ireland’s national union catalogue](https://sources.nli.ie/Record/MS_UR_082599) (catalogue; indexed location Trinity College Library, MS 2683, Oriental Miscellany). The index names Philip Finlay; no direct custodian item or scan found. [Dobronravin, pp. 300–305](https://periodicos.ufba.br/index.php/afroasia/article/download/21078/13670/71792#page=4) reports a Trinidad colophon and reads mostly Hausa Ajami, with Arabic, Eastern Fula and other candidate languages. Eastern Fula does not establish Fuuta Jalon Pular, ethnic identity, or a migration route. The reported Hiskett photocopy is a separate witness, not a second original. See [issue #39](https://github.com/ummahbuild/history-islam-americas/issues/39) for the holdings and review checklist.
 - **br-tt-dobronravin-multilingual** — [Escritos multilíngues em caracteres árabes: novas fontes de Trinidad e Brasil](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) (scholarly_lead; Afro-Ásia / UFBA; reference: pending). Major philological guide for locating Caribbean and Brazilian originals; not the manuscript itself.
 - **tt-muslim-standard-1977** — [The Muslim Standard, issue 18 April 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No18_Apr_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.18 April 1977). Historical community periodical and retrospective account; periodical itself primary evidence for 1977, not contemporary evidence of slave era.
 - **tt-muslim-standard-1977-oct** — [The Muslim Standard, issue 24 October 1977](https://www.caribbeanmuslims.com/wp-content/uploads/2017/07/MS_No24_Oct_1977.pdf) (digitized_item; Caribbean Muslims; reference: No.24 October 1977). Community periodical, inspect specific page/date and copyrights.

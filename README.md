@@ -37,8 +37,8 @@ The project focuses on thirteen connected research tracks. Each track has specif
 | [Ayuba Diallo letter, 1736](https://makingscience.royalsociety.org/items/el_i2_22/letter-from-ayuba-suleiman-ibrahima-diallo-to-jacob-smith-dated-at-yanimerow-in-the-river-gambia) | Royal Society, EL/I2/22 | Catalogue; image access pending |
 | [Bilali manuscript page](https://dlg.usg.edu/record/nge_ngen_bilali-mohammed-001) | Digital Library of Georgia | Photographed page, not full manuscript |
 | [Sana See Arabic manuscript](https://www.loc.gov/item/2018371874/) | Library of Congress, 2018371874 | Digitized item; two related records |
-| [Bahia Arabic booklet](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) | Le Havre, Ms 556 | Catalogue; published image lead |
-| [Trinidad Arabic-script manuscript study](https://periodicos.ufba.br/index.php/afroasia/article/view/21078) | Trinity College Dublin MS 2683 (reported) | Scholarly lead; shelfmark and complete scans to confirm |
+| [Bahia Arabic booklet](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D53120107) | Le Havre, Ms 556 | [Full digitization; 127 IIIF views](https://nutrisco-patrimoine.lehavre.fr/iiif/ark:/12148/btv1b10480458d/manifest.json) |
+| [Trinidad Arabic-script manuscript (1817)](https://sources.nli.ie/Record/MS_UR_082599) | Trinity College Library, MS 2683 (union-catalogue pointer) | Direct custodian item and scan pending |
 
 The [primary-source gateway](docs/PRIMARY_SOURCES.md) provides identifiers, custodians and retrieval tasks; the [archive playbook](docs/ARCHIVE_PLAYBOOK.md) explains where to look for original objects by source type and how to make a responsible request.
 
