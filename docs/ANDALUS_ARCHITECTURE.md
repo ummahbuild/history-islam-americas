@@ -31,7 +31,7 @@ All rows are retrieval tasks, not claims of Muslim authorship. Obtain dated phot
 |---|---|---|---|
 | AND-01 | Cholula, Mexico, Royal Chapel | Hypostyle plan, Córdoba comparisons, building phases | A01/A09 |
 | AND-02 | Tlaxcala, Mexico, Franciscan cathedral | Timber ceiling, dating | A01 |
-| AND-03 | Zacatlán, Mexico, San Francisco | Seville comparisons, guild rules | A01 |
+| AND-03 | Zacatlán, Mexico, San Pedro y San Pablo | Fig. 6, historically altered roof | A01 |
 | AND-04 | Tzintzuntzan, Mexico, monastery | Indigenous carpentry | A01 |
 | AND-05 | Huejotzingo, Mexico | Identify exact church and ceiling | local INAH records |
 | AND-06 | Coyoacán, Mexico, San Juan Bautista | Timber and restoration history | INAH |
@@ -66,3 +66,5 @@ Candidate Nasrid motto: ولا غالب إلا الله (There is no victor but 
 - Retrieve A01/A02 page and figure references for each site; find original contracts and guild ordinances.
 - Inspect A10, identify exact buildings and inscriptions; log timestamps only for the reference video.
 - Obtain specialist review and media permissions. No claim promotion until original evidence is examined.
+
+See the [expanded evidence indices](ANDALUS_EXPANSION.md) for the follow-up tranche and explicit limitations.

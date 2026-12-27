@@ -112,3 +112,5 @@ Seven new [country-specific tasks](docs/CONTRIBUTOR_QUEUE.md#follow-up-item-and-
 
 - [Architectural transmission and site inventory](docs/ANDALUS_ARCHITECTURE.md) — 24 site leads, inscriptions, guilds and evidence distinctions.
 - [Morisco faith, Arabic literacy and linguistic transmission](docs/IBERIAN_FAITH_AND_LANGUAGE.md) — named people, manuscript pointers and etymology research. New leads require original-source review.
+
+- [Evidence expansion and machine-readable indices](docs/ANDALUS_EXPANSION.md) — comparative site inventory, named artisans, archival and manuscript cross-indices, vocabulary, 20 country research dossiers and 30 review-stage scripts. See limitations and unmet targets.
