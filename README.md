@@ -107,3 +107,8 @@ Original project code and documentation: MIT (see [LICENSE](LICENSE)). Third-par
 
 ## Current follow-up research
 Seven new [country-specific tasks](docs/CONTRIBUTOR_QUEUE.md#follow-up-item-and-archive-retrieval) focus on Fuuta Jalon/Pulaar manuscripts in Guinea, Senegal and Mali and original returnee records in Benin, Nigeria, Ghana and Togo. See [Fula research](docs/FULA_RESEARCH.md#follow-up-item-level-comparative-witnesses) and [returnee witness matrix](docs/BRAZIL_WEST_AFRICA_RETURN.md#country-by-country-original-witness-retrieval-matrix). We distinguish modern comparative material, digitized historical objects, and citations to originals still requiring retrieval.
+
+## Al-Andalus and Islamic-derived heritage
+
+- [Architectural transmission and site inventory](docs/ANDALUS_ARCHITECTURE.md) — 24 site leads, inscriptions, guilds and evidence distinctions.
+- [Morisco faith, Arabic literacy and linguistic transmission](docs/IBERIAN_FAITH_AND_LANGUAGE.md) — named people, manuscript pointers and etymology research. New leads require original-source review.
