@@ -15,3 +15,8 @@ Morisco can identify a converted person, descendants, or a category assigned by 
 Query PARES: morisco, morisca, moro, mahometano, licencia para pasar a Indias, pasajero, La Española, Santo Domingo, Nueva España, Cartagena, Lima, tribunales de Inquisición. These are historical discovery terms, not labels to apply to living people.
 
 Work product: exact source ID, shelfmark, date, original folio, transcription, English translation, who assigned each label, documented movement versus permission, counterevidence, review notes and permissions. No new historical claim without page examination. Use [Dominican Republic](countries/do.md), [Mexico](countries/mx.md), [Peru](countries/pe.md) and [Haiti](countries/ht.md) dossiers.
+
+## Related research
+
+- [Al-Andalus and architectural transmission](ANDALUS_ARCHITECTURE.md)
+- [Faith and Arabic linguistic transmission](IBERIAN_FAITH_AND_LANGUAGE.md)
