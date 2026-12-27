@@ -34,3 +34,8 @@ Use local grep or scripts/find_sources.py, then consult the original item URL. C
 
 - [Fula manuscript research](docs/FULA_RESEARCH.md) — compare historical text witnesses and regional language traditions.
 - [Brazil–West Africa return migration](docs/BRAZIL_WEST_AFRICA_RETURN.md) — exact archival research tasks and limits.
+
+## Al-Andalus and Islamic-derived heritage
+
+- [Architectural transmission and site inventory](docs/ANDALUS_ARCHITECTURE.md) — 24 site leads, inscriptions, guilds and evidence distinctions.
+- [Morisco faith, Arabic literacy and linguistic transmission](docs/IBERIAN_FAITH_AND_LANGUAGE.md) — named people, manuscript pointers and etymology research. New leads require original-source review.
