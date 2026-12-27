@@ -29,4 +29,8 @@ Continuation of merged PR #61. All rows are seeds; this work does not publish re
 [The Islamic Star Hiding in South America's Colonial Churches](https://youtube.com/shorts/DALQ17fNt24), @SarahCasewit. Browser inspection confirmed title and channel; video playback stalled, so spoken claims and shown buildings could not be independently transcribed. Do not attribute claims beyond its title until a playable copy or transcript is available.
 
 ## Editorial safeguards
-Distinct classifications and seed status are intentional. The architecture index includes Iberian comparators and Chiloé's locally developed timber construction as a negative control. The source registry remains canonical; dimensions in the new indices are research leads. No claims added to claims.jsonl; no assertion of hidden Qur'anic mottos or widespread secret Muslim architects. No private internal links. 
+Distinct classifications and seed status are intentional. The architecture index includes Iberian comparators and Chiloé's locally developed timber construction as a negative control. The source registry remains canonical; dimensions in the new indices are research leads. No claims added to claims.jsonl; no assertion of hidden Qur'anic mottos or widespread secret Muslim architects. No private internal links.
+
+## Primary witness audit, 2026-12-28
+
+See [ANDALUS_PRIMARY_AUDIT.md](ANDALUS_PRIMARY_AUDIT.md). The initial tranche above remains a historical snapshot. The follow-up located two specific Spanish archive records, enlarged the named case register and completed the dictionary-entry audit; original scans, review and historical regional usage remain pending.
