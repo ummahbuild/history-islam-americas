@@ -41,3 +41,4 @@ Use local grep or scripts/find_sources.py, then consult the original item URL. C
 - [Morisco faith, Arabic literacy and linguistic transmission](docs/IBERIAN_FAITH_AND_LANGUAGE.md) — named people, manuscript pointers and etymology research. New leads require original-source review.
 
 - [Andalusian evidence expansion](docs/ANDALUS_EXPANSION.md): research-seed indices, not verified claims. See linked datasets for source IDs; identity, religion and architectural influence are separate dimensions. Do not interpret negative controls or candidate etymologies as positive evidence.
+- [Primary witness audit](docs/ANDALUS_PRIMARY_AUDIT.md): exact archive references, competing case interpretations, roof audit, dictionary etymologies and script versus language. Do not count accusation-only or negative-control rows as Muslims.

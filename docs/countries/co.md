@@ -42,3 +42,7 @@ An item marked digitized is indexed from the institution description, not necess
 - Cite original page/folio and source-language text; keep translations separate and request qualified human review.
 - Record uncertainty, possible alternative explanation, and permissions. No identity inferred from name, language, geography or occupation alone.
 - Run `python3 scripts/validate.py` and `python3 -m unittest discover -s tests`.
+
+## 2026-12-28 follow-up
+
+[Primary audit](../ANDALUS_PRIMARY_AUDIT.md) provides exact Ráquira and Bosa contract references and official AGN consultation route. Originals not found; no religion assigned to carpenters.

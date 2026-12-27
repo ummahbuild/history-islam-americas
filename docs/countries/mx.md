@@ -50,3 +50,7 @@ An item marked digitized is indexed from the institution description, not necess
 - Cite original page/folio and source-language text; keep translations separate and request qualified human review.
 - Record uncertainty, possible alternative explanation, and permissions. No identity inferred from name, language, geography or occupation alone.
 - Run `python3 scripts/validate.py` and `python3 -m unittest discover -s tests`.
+
+## 2026-12-28 follow-up
+
+New Spain: [primary audit](../ANDALUS_PRIMARY_AUDIT.md) documents AHN Cristóbal de la Cruz case INQUISICIÓN,1729,Exp.10, AGI 1543 expulsion, additional named case citations and seven roof audits. Exact originals pending; do not infer population or religion from charges.

@@ -64,3 +64,19 @@ Never interpret a negative search as proof that no historical record exists. Rec
 - British Library interim catalogue: exact EAP1245/4/1–10 (except /4/5 previously seeded), /3/1–2, /2/5 and EAP1042/21/10, /21/12; explicit image counts and links. Upgraded /21/12 from catalogue to digitized item. Images not independently inspected.
 - AODL: Fula language pages and three original text galleries; note site archived and authorship/reader discrepancy on Fulakunda item. BnF Ségou authority and inventory, NYPL legacy viewer not opened (search record supports 1872 print).
 - Castillo/Mann, Moreira, Essien, Amos and Strickrodt: exact cited witnesses added as scholarly leads, never original scans. No new direct Muslim-returnee primary image verified for Ghana, Benin or Togo. No direct Fula kinship/returnee links inferred.
+
+## 2026-12-28 Andalus primary witness audit
+
+| Question | Executed searches | Outcome and limitation |
+|---|---|---|
+| Mexico / Cristóbal | `"Cristóbal de la Cruz" "Inquisición" "1660" AGN`; `"INQUISICIÓN,1729,Exp.10" PARES` | Veracruz project catalogue and two scholars cite AHN file. PARES 1312310 and print variants inaccessible; no image. |
+| Colonial expulsion policy | `"moriscos" "Indias" "1543" real cédula expulsión` | PARES 264365 indexed catalogue supplies AGI 427 L30 f2v–3v; direct open failed. |
+| New Spain individual practice | `"El morisco y la inquisición novohispana" Garrido Aranda PDF`; `"Le problème morisque en Amérique" Cardaillac Persée`; María Ruiz/Francisco López variant terms | Garrido and UNAM Cardaillac text returned case citations, conflicting dates and locators. Exact Mexican AGN original image not found. |
+| CO/PE contracts | Ráquira 1600 Cristóbal de Aranda 815 819; Bosa 1606 Francisco Viruéz; site:fondosdocumentales.agn.gob.pe Diego de Medina 1652 1289 | Official archive fonds and contact route located; five exact folios not found. No requests submitted. |
+| Historic roofs | site:whc.unesco.org Tlaxcala Franciscan ensemble wooden roof; site:catalogonacionalmhi.inah.gob.mx Zacatlán and Tzintzuntzan; INAH Cuilápam | Tlaxcala official nomination and museum description; other detail access failed. No original American motto. |
+| Epigraphy comparator | site:alhambra-patronato.es epigrafía la galiba illa Allah | Comares museum panel and epigraphic project; Iberian, not American. |
+| Vocabulary | Direct open of remaining 96 DLE lookup entries, follow-ups for alfaharero, alfahar, alicatar, alcántara, almagra, ajarafe, alcatara, azogue | 106 total headwords or base forms checked; no historical American corpora attestations yet. |
+| Jamaica and Panama | Kabā PRONI address D1584/7/4, CO 137/231/153, James Coultart Angus; site:loc.gov Sana See | Two scholarly shelfmarks, repository route, catalogue text; no official item scans newly read. |
+| Video | exact ID DALQ17fNt24 and title transcript | No usable transcript returned; previous playback stalled. |
+
+More exact references and caveats in [primary audit](ANDALUS_PRIMARY_AUDIT.md). No images reproduced or primary claims promoted.
